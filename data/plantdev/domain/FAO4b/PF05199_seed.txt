@@ -1,0 +1,209 @@
+# STOCKHOLM 1.0
+#=GF ID     PF05199_seed
+#=GF AC   PF05199.20
+#=GF DE   GMC oxidoreductase
+#=GF AU   Studholme DJ;0000-0002-3010-6637
+#=GF AU   Bateman A;0000-0002-6982-4660
+#=GF SE   Pfam-B_891 (release 2.1)
+#=GF GA   24.60 24.60;
+#=GF TC   24.60 24.60;
+#=GF NC   24.50 24.50;
+#=GF BM   hmmbuild  HMM.ann SEED.ann
+#=GF SM   hmmsearch -Z 90746521 --cpu 8 -E 1000 HMM pfamseq
+#=GF TP   Domain
+#=GF WK   Glucose-methanol-choline_oxidoreductase_family
+#=GF CL   CL0063
+#=GF DR   INTERPRO; IPR007867;
+#=GF DR   PROSITE; PDOC00543;
+#=GF DR   SCOP; 1gal; fa;
+#=GF DR   HOMSTRAD; cox;
+#=GF DR   SO; 0000417; polypeptide_domain;
+#=GF CC   This domain found associated with Pfam:PF00732.
+#=GF SQ   71
+#=GS B1KCP6_BURO0/388-521      AC B1KCP6.1
+#=GS Q5NT46_RHILI/381-513      AC Q5NT46.1
+#=GS B7KWU9_METC4/374-506      AC B7KWU9.1
+#=GS A6U6E8_SINMW/388-519      AC A6U6E8.1
+#=GS A7F623_SCLS1/399-509      AC A7F623.1
+#=GS Q7RXM0_NEUCR/646-779      AC Q7RXM0.1
+#=GS Q5BFQ7_EMENI/563-727      AC Q5BFQ7.1
+#=GS FAO1_ARATH/600-741        AC Q9ZWB9.2
+#=GS Q5Z168_NOCFA/512-652      AC Q5Z168.1
+#=GS Q9P8D9_CANTR/536-687      AC Q9P8D9.1
+#=GS Q98C76_RHILO/406-515      AC Q98C76.1
+#=GS A3Y7A5_9GAMM/447-587      AC A3Y7A5.1
+#=GS A8GCS1_SERP5/419-536      AC A8GCS1.1
+#=GS Q98D66_RHILO/338-466      AC Q98D66.1
+#=GS Q2KWN8_BORA1/412-537      AC Q2KWN8.1
+#=GS Q2N8A7_ERYLH/364-494      AC Q2N8A7.1
+#=GS Q1LDA1_CUPMC/389-514      AC Q1LDA1.1
+#=GS Q11KP3_CHESB/384-512      AC Q11KP3.1
+#=GS Q7NJ28_GLOVI/406-519      AC Q7NJ28.1
+#=GS A3JIL6_9GAMM/395-511      AC A3JIL6.1
+#=GS Q48AN6_COLP3/439-557      AC Q48AN6.1
+#=GS B0T1W5_CAUSK/446-566      AC B0T1W5.1
+#=GS Q0C2W7_HYPNA/383-503      AC Q0C2W7.1
+#=GS Q9I1K8_PSEAE/444-570      AC Q9I1K8.1
+#=GS B1KP97_SHEWM/425-549      AC B1KP97.1
+#=GS Q0X0F7_STRHI/382-500      AC Q0X0F7.1
+#=GS A4WZS5_CERS5/416-536      AC A4WZS5.1
+#=GS A0L0Q0_SHESA/380-515      AC A0L0Q0.1
+#=GS A6GQ59_9BURK/391-527      AC A6GQ59.1
+#=GS Q5Z338_NOCFA/392-516      AC Q5Z338.1
+#=GS E0TBM8_PARBH/433-539      AC E0TBM8.1
+#=GS I6Y8H4_MYCTU/358-471      AC I6Y8H4.1
+#=GS Q4Q196_LEIMA/384-528      AC Q4Q196.1
+#=GS Q4CRL8_TRYCC/392-497      AC Q4CRL8.1
+#=GS A4HC08_LEIBR/399-505      AC A4HC08.1
+#=GS Q7UGS8_RHOBA/363-488      AC Q7UGS8.1
+#=GS A2R910_ASPNC/384-522      AC A2R910.1
+#=GS A0A0D1E4V3_MYCMD/457-605  AC A0A0D1E4V3.1
+#=GS Q2HXX0_9HYPH/384-516      AC Q2HXX0.1
+#=GS A0A0H3AP29_BRUO2/388-521  AC A0A0H3AP29.1
+#=GS PDH1_LEUMG/455-590        AC Q3L245.1
+#=GS Q0V0I0_PHANO/35-169       AC Q0V0I0.1
+#=GS A2QFN1_ASPNC/391-525      AC A2QFN1.1
+#=GS Q0UIY3_PHANO/440-581      AC Q0UIY3.2
+#=GS Q0UXV3_PHANO/451-584      AC Q0UXV3.2
+#=GS Q0UNH8_PHANO/458-595      AC Q0UNH8.1
+#=GS A2R5M3_ASPNC/502-638      AC A2R5M3.1
+#=GS A1DKB2_NEOFI/495-632      AC A1DKB2.1
+#=GS Q2H7W5_CHAGB/515-658      AC Q2H7W5.1
+#=GS Q9UVU1_OGAME/423-625      AC Q9UVU1.1
+#=GS Q6HMK7_BACHK/405-548      AC Q6HMK7.1
+#=GS Q0CLH8_ASPTN/429-565      AC Q0CLH8.1
+#=GS Q0UEJ7_PHANO/430-567      AC Q0UEJ7.2
+#=GS XPTC_EMENI/471-606        AC Q5AUN2.1
+#=GS A1CYM3_NEOFI/446-584      AC A1CYM3.1
+#=GS A7F032_SCLS1/452-591      AC A7F032.1
+#=GS Q2U5U1_ASPOR/416-550      AC Q2U5U1.1
+#=GS A7F9W5_SCLS1/421-559      AC A7F9W5.1
+#=GS A0R314_MYCS2/318-451      AC A0R314.1
+#=GS EO_SPOLI/452-585          AC Q95NZ0.1
+#=GS Q16KB0_AEDAE/417-559      AC Q16KB0.1
+#=GS Q7QFY3_ANOGA/491-632      AC Q7QFY3.5
+#=GS A0A8U0WQ67_APIME/456-597  AC A0A8U0WQ67.1
+#=GS Q5TN50_ANOGA/472-613      AC Q5TN50.3
+#=GS A3TUT3_PSEBH/386-521      AC A3TUT3.1
+#=GS A3X9D3_9RHOB/394-528      AC A3X9D3.1
+#=GS Q89XE7_BRADU/372-556      AC Q89XE7.1
+#=GS Q13N79_PARXL/391-574      AC Q13N79.1
+#=GS A4FHF4_SACEN/372-512      AC A4FHF4.1
+#=GS A6V9M8_PSEP7/358-495      AC A6V9M8.1
+#=GS A6T1V4_JANMA/364-499      AC A6T1V4.1
+B1KCP6_BURO0/388-521                 PRSE.GHVKIQS..PDPRLPP.....EV.VANYLADAY...........D.QRMSV....NAFR.LMRNVLAAD...........PLA..................................SLLEGETRPGL.......AVQTDG..........EIIDLFRR..EGQ.SGYHAC.GTCKM.GSDPL.......AVLD.SRLRVRGVEGLRVMDLSVTPTM.ISGNTNGPMMAMA
+Q5NT46_RHILI/381-513                 PTSR.GSVRISG..PELGDRL.....II.DPAYLQTGR...........D.RERFR....RALE.ASRTIGHRD...........ELA..................................GWRERELLPG........TPNSAA..........EMDDFIAR..SVI.THHHPC.GTCRM.GKDPD.......AVVD.ANLRLKALDNLFVVDASIMPNL.TAGPIHAAVLAIA
+B7KWU9_METC4/374-506                 STSV.GSLRLES..AEPDGPI.....TL.RPNFLAEPA...........D.RAALA....GAIE.TILDLADTA...........AFR..................................DLGAMPLTPA........RRLDRS..........EADTFVAR..ACS.TFFHTC.GTCAM.GTGPA.......AVVD.PALNLHGVAGLRLADASVIPTI.PTGNTQAAVVMIA
+A6U6E8_SINMW/388-519                 PKSR.GRLRLSG..PNTNDPI.....LI.EPNSLSEPE...........D.VAAAL....AAVE.LCRELGNSD...........AFT..................................PLVACEAVPGTRDRA...................GMIDFIRK..SAV.TYWHQS.CTAKM.GRDSM.......SVVN.NELKVYGVESLRIADASIMPRI.TTGNTMAPCVVIG
+A7F623_SCLS1/399-509                 PGSS.SSVYYSH........................PR...........D.AQDIS....QFIH.DIFAALPAA.....................................................GLTPLNIPQNSTREEIETYITTWSAYARG..............QVNHWS.SSCRL.G...........KCVD.VDTKVVGTTNLHVVDASIIAPV..TVNPQFAVMAAA
+#=GR A7F623_SCLS1/399-509      pAS   .............................................................................................................................................................................*..............................................................
+Q7RXM0_NEUCR/646-779                 ATSR.GRMTLSP..TLNTVVS........DLPYLKDPN...........D.KAAVV....QGIV.NLQKALANV....................................................KGLTWAYPSANQTAADFVDK..........QPVTYQSR......RSNHWM.GTNKM.GTDDGRSG..GTAVVD.TNTRVYGTDNLYVVDASIFPGV.PTTNPTAYIVVAA
+#=GR Q7RXM0_NEUCR/646-779      pAS   .............................................................................................................................................................................*..............................................................
+Q5BFQ7_EMENI/563-727                 PRSA.GFITLVRDRDPGRVYPDPNDGRV.RIDYDVSGF...........D.RNHMV....EGLV.ATAKISYISG........A.REIHTSYRDMPPFIRPA......EDKGGSPLGINDPVFQAWIEELRRKAPKTSDRVMWASA...........................HQM.GSCRM.GTSPRH......SVVD.PDGQVWGTKGLYVIDASIFPSA.SGVNPMITNMAIA
+#=GR Q5BFQ7_EMENI/563-727      pAS   .............................................................................................................................................................................*..............................................................
+FAO1_ARATH/600-741                   DEGV.GEVKGD..................IVKYRLTKA...........D.EENLT....IGLK.QALRILVAA...........GAAEVGTYRSDGQRM..........KCDGIKQKDLEAFLDTVNAPPGVVSMSKHWTQSFTA...........................HQI.GCCRM.GATEKE......GAID.GKGESWEAEDLYVCDASVLPTA.LGVNPMITVQSTA
+#=GR FAO1_ARATH/600-741        pAS   .............................................................................................................................................................................*..............................................................
+Q5Z168_NOCFA/512-652                 DRDS.GRVE.....VDKAGHP........IVHYTISDR...........D.RDHLH....TGIL.GAASILEAA...........GAK.................................KIFSGHQAGPVYQPGVRGSHAEFAA..........ACQAAGYRPGRCGMAALHIM.GSARM.GGSRDT......CALD.PDGATWEVPNVVVADASCFPTS.SGVNPMVSIEAIA
+#=GR Q5Z168_NOCFA/512-652      pAS   .............................................................................................................................................................................*..............................................................
+Q9P8D9_CANTR/536-687                 DTTS.GSVS.....ADPKKPE.....AL.IVDYDVSKF...........D.KNAIL....QAFL.ITSDMLHIE...........GAKRILSPQAWVPIF..........ESSKPRDERSIDDKDYVEWRAKAAKIPFDSYGSAYG.........................SAHQM.STCRMSGKGPKY......GAVD.TDGRLFECSNVYVADASVLPTA.SGANPMITTMTFA
+Q98C76_RHILO/406-515                 DE...NFVTLDE..DDN............AFVSFKAPS...........D..........YAVK.GMARALDKL...................................................PELLAPLPVERLFDRGIRPTE..........................SHVQ.GTLRM.GTGPAD......SVID.SNMIHHRLRNLVVVGTSTYPSC.SCANPSLTAAALS
+A3Y7A5_9GAMM/447-587                 PDPD.NRVTLSD.QLDPLGLP.....RP.EVNFQLDDY...........T.LKGCK....KAWD.WHLDIFHKL...........NITTITGD.......................KMPAKTDENWHKFVAGDFDKPYQLSLTSGD...........................AVIAGTVCM.GDDPKT......AVVN.SHCQSFDHDNLYVVGTANYLSV.GSASPSLTAAALG
+A8GCS1_SERP5/419-536                 PDPN.NRLTLSKTRKDAHGLP.....CP.DIHYDVGDY.............VRKGAEAAHKQLE.HIGQLFDAD............................................................EFNITTSLNANN...........................HIM.GGTIM.GHSPED......SVVD.GNCRTHDHANLWLPGGGAIPSA.SVVNSTLTMAALG
+Q98D66_RHILO/338-466                 PLAS.NQIELSKTDVDHAGVP.....RI.ELHWKKSEL...........E.RRTLV....EGLK.LFGTTLIEK...........D.....................................LGRVRLMDWIANGEDYPTDEETA.........................GHHHM.GGTRM.GIDMTR......SVVD.ANCKVHGMDNLYVGGSSVFCTS.GQANPTTTITALA
+Q2KWN8_BORA1/412-537                 PNPD.SRVTLGP.QTDALGMP.....RL.HIDWRYTPE...........D.VVTVQ....RALA.ALAQDLDRS...........G.....................................VGRFEYDPEQVEAEMTRYGAYGG...........................HHI.GTARM.GSDPRN......SVVD.ANCRVHETSNLYIASSAVFPTS.SQANPTLTIVALA
+#=GR Q2KWN8_BORA1/412-537      pAS   .............................................................................................................................................................................*..............................................................
+Q2N8A7_ERYLH/364-494                 GHERDSRITLSDTLSDAHGTP.....LP.AIDWTVTPA...........D.VEQLH.........ALADIFERH...........WDRG................................ELAGLGTFERFPRAGVEQALVHSGG.........................IYHPT.GSTRM.AASAAD......GVVD.ADLRLFAEPRVQLVGTSVLPSG.GGANPTMTALLLA
+#=GR Q2N8A7_ERYLH/364-494      pAS   .............................................................................................................................................................................*..............................................................
+Q1LDA1_CUPMC/389-514                 PRAD.STIRLSD.SRDCLGLC.....RT.RLDWRISNH...........E.VDTIR....AFAK.VAQDSLAGI..................................................ARVSDPSLSEAPDDSIRATCDD.........................MNHHM.GGMRM.SASASD......GIVD.LDLKLHGMDNGYVCSGAVFPTS.SFSNPTHTVLALA
+#=GR Q1LDA1_CUPMC/389-514      pAS   .............................................................................................................................................................................*..............................................................
+Q11KP3_CHESB/384-512                 PLRE.SGLRLTG.KNDPQGMP.....IA.EIDWRIDGQ...........PELETIA....TFSS.LVADFLKRE...........G.....................................LAQVSLDPRLTARDPGFLSKIED.........................GFHQM.GMARM.GASPSD......GVVD.KDLRVFGTDNLFVAGAAAFRPA.GFPNPTLTAIALA
+Q7NJ28_GLOVI/406-519                 PYAH.NYLELSD.EPDQRGLP.....KP.RIHFSNGKN...........E.RRLRD....HAEA.LMRRIWEAA............................................................GAQAVWTFERNA...........................HTI.GTCRM.GADPKR......AVVD.PEGRAFDVPNLYIIDNSVFPSA.LSVNPALTIMALS
+#=GR Q7NJ28_GLOVI/406-519      pAS   .............................................................................................................................................................................*..............................................................
+A3JIL6_9GAMM/395-511                 PRET.NRITLNTDVRDAFGMP.....VA.NVHYDDHEN...........D.IAMRE....HAFE.RGEAIYKAV..........................................................GALETIRTPPYPST...........................HNL.GSCRM.SAKAQD......GVCN.GFGQTHDIPNLFISDGSQFTTS.AAENPTLTIVALA
+Q48AN6_COLP3/439-557                 PTDD.CFVSLDNEVTDQWGDP.....VA.KVRIGYHDH...........D.LEVGE....YLSK.KAEKLLEAL.........................................................GAKNVSSSVSGYPST...........................NLMAGGCRF.GNDPKT......SVLN.KTCQAHEVDNLYVTDGSFMPTG.GSVPYTFTIYANA
+B0T1W5_CAUSK/446-566                 PYQD.NRLTLNHETRDQFGLP.....TL.SMNVTIREN...........E.IAMRR....DMQT.AAAEMLEAA......................................................GFKNVQGRDGGYSPGLGI...........................HEM.GTARM.GRDPKT......SVLN.AHNQVHECRNVYVTDGAAMTSA.SCVNPSLTYMALT
+Q0C2W7_HYPNA/383-503                 PTAE.NRVSLSSDKTDKWGAP.....AL.RIEMQWSDA...........D.RTLAA....SMSR.ALDDLFAAL........................................................GAKVLVRPEGPARPGT.........................SVHEC.GGARL.GTDATT......SVLT.PHNECWAMPGLYVTDGAALPSQ.GIQNPTLTIMALT
+#=GR Q0C2W7_HYPNA/383-503      pAS   .............................................................................................................................................................................*..............................................................
+Q9I1K8_PSEAE/444-570                 TYRD.NYLDLDPTYKDAYGQP.....LL.RMTFDWKDN...........E.IRMSR....YVTE.HMRKIAEAM...........N.....................................PKAISVSVKNFGDHFNTRVYQTT...........................HLL.GGAIM.GSDPKT......SVLN.RYLQSWDVHNVFVMGASAFPQG.TGYNPTGLVAALA
+#=GR Q9I1K8_PSEAE/444-570      pAS   .............................................................................................................................................................................*..............................................................
+B1KP97_SHEWM/425-549                 PNDD.CYMEIDEDVKDKWGIP.....VV.KFHWKWSQH...........E.LKQVE....HGLK.TARQILETM....................................................GAKFDKPLPKAEDAILKGGQ.........................IIHEV.GSTRM.GDSPTE......SVTN.QWGQTWDCSNLFVMDAGVFASN.PHKNCTLTIMTLA
+#=GR B1KP97_SHEWM/425-549      pAS   .............................................................................................................................................................................*..............................................................
+Q0X0F7_STRHI/382-500                 PQAE.NRVRLSR.TRDRDGLP.....RI.VMDYRPHPA...........D.LRRLA....VLSE.RAHDILTKA.......................................................GAVDVREVDTAYELGSA...........................HLH.GTLRA.GRDPRT......SVTD.PFGRLHDHDNVWSVDGATFPFA.GNPNPTLTIQANA
+#=GR Q0X0F7_STRHI/382-500      pAS   .............................................................................................................................................................................*..............................................................
+A4WZS5_CERS5/416-536                 PHPE.SRIRLST.RRDAHGMP.....IP.RIESRLGP............DAFARLR....FMAR.TCRAILAAA......................................................GCAAPFEEFSSADAFSST...........................HVF.GTCRM.GHDPMR......NVVD.GWGRSHRWPNLFVADASLFPSSGGGESPGLTIQALA
+A0L0Q0_SHESA/380-515                 PDSQGGQVHLTS.....TGF.........ALDYPLTEA...........F.WRAAR....RAYA.SMAELQFSA....................................................GALKVLPISDGMPYLSSWKEA.......KESIAQMDLAPLRTVVASAHVM.GGCPF.GEDEKL......SMVN.SFGQSHYLDNLSVMDGSIFPTS.LGANPQLSIYGIT
+A6GQ59_9BURK/391-527                 SGSVGGQVRLNS.....DGSP........VLDYKLTPA...........I.WDAAR....RALV.AMAELQHAA....................................................GALSTLPVHEFSKPANNIDEA.......LKQINALDMKPLSMKVVSAHVM.GGCAM.AGEEKL......GVAR.PDGRHWQIENLSIHDGSLFPTS.IGANPQLSIYGLT
+#=GR A6GQ59_9BURK/391-527      pAS   .............................................................................................................................................................................*..............................................................
+Q5Z338_NOCFA/392-516                 PVET.GALASLGMVLDPTRTRFGYNAADGRVGLSWDRV...........N.RDQVV....AAAR.TVDQRIAER....................................................AGSLVGYGPIGYDANALFTA...........................HPL.GGAVL.G...........KATD.GYGRVHGHPGLYVMDGAAIPGSTATVNPSLTITALA
+#=GR Q5Z338_NOCFA/392-516      pAS   .............................................................................................................................................................................*..............................................................
+E0TBM8_PARBH/433-539                 PVSPGGYFTYDE..RKDDAVL........NWDQAVDRE...........................LTQRITAKM.....................................................QEVVGPDDLLFDTTTAETT.........................TWHPL.GGAIM.G...........KVCD.LAGRVMGQTGLYVVDGALIAGSTGACNPSMTIAALA
+#=GR E0TBM8_PARBH/433-539      pAS   .............................................................................................................................................................................*..............................................................
+I6Y8H4_MYCTU/358-471                 PRAR.GRITLVS..SDPQIPV.....RI.EHRYDSEPA...........D.VAALR....QGSA.LAHELCGAA....................................................TRIGP...................................AVWATSQHLC.GSAPM.GTDDDP.....RAVVD.PRCRVRGIENLWVIDGSVLPSI.TSRGPHATIVMLG
+#=GR I6Y8H4_MYCTU/358-471      pAS   .............................................................................................................................................................................*..............................................................
+Q4Q196_LEIMA/384-528                 PSSR.GEVLYDG..SKGTTLI........RSGMLSTRE...........D.VLAMD....EGVQ.WVGLLTTRD...........GTLRS..............................VNHVDEKGRHVSPFWSYGAALHHPRDGLITQCGTAAFLAEHVKS.......GGDLY.GTCAM.G...........TVVD.SQLRVKGIAGLFVADSSVVPVP.TVASSSTLGSAIG
+Q4CRL8_TRYCC/392-497                 PKSR.GCIRADG..............TI.DPKYLTHPD...........D.EKALC....KAVA.RIKELTKML........................................................PFSNIFTDMIAERFES..........................ASIY.GGASF.............PVLDQATFRVKNTDNVYVCDESVFCSP.LIGDSLPYMLALG
+A4HC08_LEIBR/399-505                 PRSR.GQVSANG..............SL.DPSYFSEAG...........D.LAILQ....KGVA.YVKNCLVKK.......................................................TPFQPIIGSLAHERFES........................SGING..GSCS..............GAVDPQNCRLRDVKNVYVCDHSILPSP.LTGSTLPYTLALA
+Q7UGS8_RHOBA/363-488                 PLSR.GRIRWSD..DET.........II.DAGYWNDDR...........D.RVELL....EGVR.WVRDLVKQS...........MLD..................................QWLRSEMIPGA.......KRQTDD..........AICAAMAR...YSQTLYHPA.GTCAL.G...........SVVD.SDFSVRGMSNLRVVDASVLAEP.TIGNPTATLAALA
+#=GR Q7UGS8_RHOBA/363-488      pAS   .............................................................................................................................................................................*..............................................................
+A2R910_ASPNC/384-522                 PRSR.GRIYLTS..ADPSVKP.....AL.DFRYFTDPEG.........YD.AATIV....AGLK.AAREIAKQS...........PFK..................................DWIKREVAPGP.......NVQTDE..........ELSEYGRR..VAH.TVYHPA.GTTKM.GNLTRDP....MAVVD.PKLKVRGLKNVRIADAGVFPEM.PTINPMLTVLAIG
+#=GR A2R910_ASPNC/384-522      pAS   .............................................................................................................................................................................*..............................................................
+A0A0D1E4V3_MYCMD/457-605             PRSK.GTISIKS..ADPWEKA.....IV.DPKYFTDPDD.........ND.RKVTL....AGVR.LAIAIAKAN...........ALQPY.............................LEDYQSDNEDDFWWPVSSTDPDKLTDD..........QLMKFICK..RAF.TLYHPV.GTAKM.GPDASD......SVVD.TALHVHGVDRLVVCDASIFPEQ.ISGHPTAAIIAVA
+#=GR A0A0D1E4V3_MYCMD/457-605  pAS   .............................................................................................................................................................................*..............................................................
+#=GR A0A0D1E4V3_MYCMD/457-605  sAS   ..................................................................................................................................................................................................................................*.........
+Q2HXX0_9HYPH/384-516                 PQSR.GTVRLRS..GDPAIPP.....AI.DPRLGSEHA...........D.LASLR....DGVR.DMCDMMMCG...........PLK..................................NFVKRPIDAEAFGNLS..................SLETFVRA..RAE.TVYHPV.GTCKM.GADDA.......SVVD.PSMKVRGLDGLRVVDGSVMPTL.LSGNTNLPIMAMA
+A0A0H3AP29_BRUO2/388-521             PNAQ.GTVTLRS..PRATDKA.....VC.TPQCMTDAY...........D.IAAMM....SGIK.QVRQIMNSE...........PIK..................................SRVVAEEVPGP.......DVQSDD..........EIFRFMEE..TGN.TAQHTA.GTCKM.GKAPM.......AVVD.ERLRVRGIERLRVVDASVMPKL.TSGNTSAPAIMIG
+PDH1_LEUMG/455-590                   SISR.GSISLSD..NNPFTYP.....LI.DLNMFKEDI...........D.IAILR....EGIR.SAGRMFSSK...........AFK..................................NSVNKFVYPPA.......DATSDE..........DLDAFLRS..STF.SYVHGV.GTLSM.SPKGAS.....WGVVN.PDFKVKGTSGLRVVDASVIPHA.PAAHTQLPVYAFA
+Q0V0I0_PHANO/35-169                  PLSR.GTVTLKS..ASPTDNP.....VC.DPRFLSTHT...........D.RFILH....RAVS.GNLKIVNTA...........QFT..................................DVIETEFAPLGFPVLK..QESSAD..........EVDARIRA..ARA.TVSHPM.GTCAL.G...........TVLD.EEFRVKGVQELRVCDASMFPEH.VAAMPSCLIYALA
+A2QFN1_ASPNC/391-525                 PTSR.GSVTLAS..ADPTADP.....VL.DPRYLDTET...........D.RAAIR....AGMR.VALRVMETD...........SAK.................................EVIDGETPPPGHEPITSASSNADLD..........RRVQIVGS......SFFQNG.GTAAM.G...........TVVD.TQCRVKGVQNLRVCDASVLPLP.LAGHYQAPMYAFG
+Q0UIY3_PHANO/440-581                 PEAA.GYMELAS..SNYRDQP.....LI.HPNYYGSESNFAMATNVLAGD.KAAIL....YGYK.QLRKVVTDP...........ALS..................................PVLLKEVYPGA.......NVTSDE..........DLWKAIQN..ASL.TFHHPL.GTVAL.G...........TVVEGKTWRIKGLQGIRVIDSSTFPSM.PTCHTMHTVYAYA
+Q0UXV3_PHANO/451-584                 ASSA.GNITIRS..ADNTVAP.....VV.YLGWLDSKE...........D.QEQAV....ASYR.RARSIAAKI...........A.....................................AFGPELAPGA.......NVTTDA..........QILNYIKT..KGIGAIHHGA.ATCAM.GKSPAD.....GSVVD.SKARVFGVHGLRVIDASSLPFS.APGHTQGVTYAHA
+Q0UNH8_PHANO/458-595                 PTSR.GNVRIAS..SSMRDAP.....LI.DPAWLTTKA...........D.LEVMV....AIFK.RMRQIWTGT...........AIQ.................................KITVGDEAWPGP.......SVKTDE..........DIVAFLKQ..TAT.PMSHAT.STNKM.GKKSDP.....LAVVD.SQCKVLGVKNLRVIDGSAVPFLPPGEAPQSAIYMLA
+A2R5M3_ASPNC/502-638                 PISK.GTIKLRS..KSMDDKP.....VL.DPQWLKSPT...........D.MDTAV....AGLQ.YLLRLYGTN...........SMK..................................PILNASGKPIDL......ESSNKD..........DLIKYVKN..NYR.TLNHQS.ASCRM.GKRDDP.....MAVVD.SKGKVIGVDRLRIADPSAWPFL.PAGFPLGTAYMFA
+#=GR A2R5M3_ASPNC/502-638      pAS   .............................................................................................................................................................................*..............................................................
+A1DKB2_NEOFI/495-632                 PRNTAGTVALQS..ANPLDVP.....KI.TFNYFDTGVGD.......YDADLTALY....EAIE.LARDAFKRQ...........L.....................................VNVTEVLPGA.......AVTSKE..........DIENYVKD..AAW..GHHAS.CTCPI.GADDDP.....MAVLD.SKFRVRGVSGLRVVDASVYPKI.PGTFTAVSTYMVA
+#=GR A1DKB2_NEOFI/495-632      pAS   .............................................................................................................................................................................*..............................................................
+Q2H7W5_CHAGB/515-658                 A....GYVRIKS..TDPTVIP.....DI.NIAQYESPRAG.......DVD.LGAMI....DAVAWVRRNFLSLP....................................................APYGPVTPTEPPCNAGLTADGYC...KDPEEDRKFVYE..QTF..GHHPV.GTCQI.GKKGEK.....MAVVD.SKFRVFGVKGLRVVDASVFPVA.PGGFPVLPTFMVG
+#=GR Q2H7W5_CHAGB/515-658      pAS   .............................................................................................................................................................................*..............................................................
+Q9UVU1_OGAME/423-625                 PFSR.GFVHVVS..PSPYDAP.....DF.DPGFMNDPK...........D.MWPMV....WAYK.MSRETARRMECFAGEVTSHHPKYPYDSPARAKDLDLETCKAYAGPDHFTANLYHGSWTIPLEKPTPKNTSHVYSNQVELHAQLEYSKEDDIAIENYIKE..HVE.TTWHCL.GTCSM.APREGSSIVPTGGVVD.ERLNVYDVAHLKCADLSICPDN.VGCNTYSTALLVG
+Q6HMK7_BACHK/405-548                 PKSK.GKITVAH..SDPEAYP.....SI.DFNPLDNID...........D.LNFMV....DQYI.KTFNIAMKA...........RELD................................PNGIYNVVYPPENIFNLTNEEEKRN..........LLADYVKA..SYT.SFAHYG.GQCKM.GKSIED......GVVN.EYLNVFGTKNLKVADLSISPIL.PDGNTSIPAQMIG
+Q0CLH8_ASPTN/429-565                 PVSEPGEVTLNS..ADPLQQP.....NI.NLNYFNNDL...........D.IIALR....EGIR.FAYDVLKNG....................................................DGFRDIFVDEYPWEMPLHDD..........KLMKQAVL..DRSQTSFHPC.GTARL.SKHIGQ......GVVD.PGLKVHGIKNLRVIDASVIPVI.PDCRIQNSVYMVG
+#=GR Q0CLH8_ASPTN/429-565      pAS   .............................................................................................................................................................................*..............................................................
+Q0UEJ7_PHANO/430-567                 PLSR.GTVYLNA..SNPTGPP.....EV.THNAFVNPI...........D.RTIMA....IGLR.FFRTVWARP...........ELS..................................RFKISETVPGA.......RYTTDK..........EIYDALLAQASLSPTLAHPA.GSCPM.MPEHAG......GCVN.DKLMVYGTQHLSIVDASIIPII.PSCHLQATMYGIG
+XPTC_EMENI/471-606                   PFSR.GYVYINQ..TDPLANP.....VI.DFRTASDPT...........D.FQLHI....ALLH.KQRELFNAP....................................................SLAALGPTEVVPGPAVQTDE..........DIIKLMRE..ILQPSNGHQC.CSAPM.MPRELG......GVLS.PEMKVYGTTGLRVIDISHWPKE.LSGPPMASIYAAG
+#=GR XPTC_EMENI/471-606        pAS   .............................................................................................................................................................................*..............................................................
+A1CYM3_NEOFI/446-584                 PFSR.GSVHLSSTREEDINAP.....SI.NPNFFQVDF...........D.LQTEI....AIGK.LAQSFWEQG...........P......................................V.KSLHPVPMPGRALDDNATDT..........EWMAFTKE..TFV.PNYHPV.GTASM.MARKLG......GVVD.SRLKVYGTENVRVVDASVIPLQ.VSGHLTATLYAVA
+#=GR A1CYM3_NEOFI/446-584      pAS   .............................................................................................................................................................................*..............................................................
+#=GR A1CYM3_NEOFI/446-584      sAS   ..................................................................................................................................................................................................................................*.........
+A7F032_SCLS1/452-591                 PFTR.GFVHILH..RDPYLRH.....VMTNPRYFGNEL...........D.ILGQA....AASK.LARDLSDAG...........SMA..................................RFYEKEVIPGATKLK...PDANLD..........EWISYVKQ..NFR.PNYHNV.GSCSM.MARELG......GVVN.PQGKVYDVHGLRVIDASVVPTQ.VSAHIMTVLYGMA
+#=GR A7F032_SCLS1/452-591      pAS   .............................................................................................................................................................................*..............................................................
+#=GR A7F032_SCLS1/452-591      sAS   ..................................................................................................................................................................................................................................*.........
+Q2U5U1_ASPOR/416-550                 AQGR.GEVTLQS..SDPNVPL.....LF.DPKFLSHPF...........D.RRVAI....ESLR.DAFRIAKSD.....................................................GYTKDNVMELAGPKSDSDE..........DLLEYWKQ..NIS.SSWHMT.GTIKM.GKKGDT.....DAAVD.NDFRFMGIDGLRVADMSVVPVL.ANCHVQAVAYVTG
+#=GR Q2U5U1_ASPOR/416-550      pAS   .............................................................................................................................................................................*..............................................................
+#=GR Q2U5U1_ASPOR/416-550      sAS   ..................................................................................................................................................................................................................................*.........
+A7F9W5_SCLS1/421-559                 PQAT.GSITLSS..SNPSDPP.....II.NANLMNHPY...........D.RRVLI....EAVR.KTLEFLDTP..................................................IFREKTIKMIGVPEGGVEAGDE..........EIWEHCRK..NLF.SSWHIC.STVRM.GKDKDEN....TACVD.TNFRVLGVEGLRVVDCSVLPLL.PNNHTQSTAYLVG
+#=GR A7F9W5_SCLS1/421-559      pAS   .............................................................................................................................................................................*..............................................................
+#=GR A7F9W5_SCLS1/421-559      sAS   ..................................................................................................................................................................................................................................*.........
+A0R314_MYCS2/318-451                 PHSR.GTVRLAG..LTAEVPP.....VV.NPHHLEDER...........D.MKTML....DGLD.VARQIGASP...........ELR..................................PWLAEELAPGA.......HITDED..........RLREYIRT..TGG.NWFHPV.GTCAL.GESKM.......SVVD.SRLRVRGTDGLRVIDASVMPSL.PSNNIVATVYAIA
+#=GR A0R314_MYCS2/318-451      pAS   .............................................................................................................................................................................*..............................................................
+EO_SPOLI/452-585                     PQSR.GHVTLKS..LNPDDDP.....AI.YSGTFDHEA...........D.MEGFP....EAIE.KAISLVNTT...........HFKK................................LGARVVDLTPESCRGLQEPQRTRCS...............VRA..LAL.AAWHAV.GTARL.G...........AVLD.AELRVRGLEGLRVADASVMPTM.VRGNTNAPVVMIA
+Q16KB0_AEDAE/417-559                 PESK.GFIKLRD..SNPHSSP.....VI.QPNYLTEQK...........D.IQTLI....TGLK.ILQQMVDQS...........AM...................................RTLGAELNPKPFPGCEQHPFGSDS..........YWECYIRA..LTL.TIYHPV.GTCRM.GSPGDP.....DAVVSNKDFKVHHLDNLYVVDGSIMPNL.PSGNPNSVVIALA
+#=GR Q16KB0_AEDAE/417-559      pAS   .............................................................................................................................................................................*..............................................................
+Q7QFY3_ANOGA/491-632                 PESR.GHLKLRS..INPYSAL.....KI.YPGYFGADR...........D.VETML....EGIK.EAVRISKSP...........AM...................................RRYDARVLGIPLPNCEQWDQREDE..........YWRCAIRT..LSS.TAYQQL.GSCRM.GPAGDP.....LAVVA.PDLRVHGVQGLRVADVSVVPTT.ISAQSAAIDYMIG
+A0A8U0WQ67_APIME/456-597             PTSK.GRITLNS..KDPLDPP.....VI.WSNDLATEH...........D.RSVMI....QAIR.VVQKLVNTT...........VM...................................RDLGVEFQKIELKQCDEFVEDSDD..........YWNCVIQY..NTR.AENHQT.GTAKM.GPSYDP.....MAVVS.PRLKVHGIRGLRVADASVQPQV.ISGNPVASVNMVG
+#=GR A0A8U0WQ67_APIME/456-597  pAS   .............................................................................................................................................................................*..............................................................
+Q5TN50_ANOGA/472-613                 PRAV.GRVELKS..SNPFNHP.....MF.RYQYFEDER...........D.VDALV....YAIK.EVIRISTKA...........PL...................................RRFGVELYTRKVPGCQYMAFNTID..........YWRCHVRH..LTA.TFQHQV.ATCKM.GPPQDP.....EAVVD.SRLRVYGIKGLRVADVGIIPEA.PTGHTCAHSFLIG
+#=GR Q5TN50_ANOGA/472-613      pAS   .............................................................................................................................................................................*..............................................................
+#=GR Q5TN50_ANOGA/472-613      sAS   ..................................................................................................................................................................................................................................*.........
+A3TUT3_PSEBH/386-521                 SPSR.GTVTLRS..RDPDDAP.....VI.RFNYMSHEK...........D.WADFR....TCIR.LTRRIFAQP....................................................AFAPYYKHEIQPGAAAQSDE..........ALNDFIRD..HVE.SAYHPC.GTARM.GRADDP.....GAVVD.PETRVIGVDRLRLADSSVFPRI.TNGNLNAPSIMVG
+#=GR A3TUT3_PSEBH/386-521      pAS   .............................................................................................................................................................................*..............................................................
+A3X9D3_9RHOB/394-528                 PTSR.GRIDISG..AGVDALP.....RI.QTNALTTGE...........D.EARVV....AGGR.LCAQIMKAP....................................................IMQKLVTEPMYADLRTLTDE..........GILEDFRA...RCGSVFHPV.STCRM.GKDAAS......SVTD.PQLQVHGVRNLRVVDASVFPSV.TSGNTNAPTMMLA
+Q89XE7_BRADU/372-556                 TYSETGQVKLAS..RDPSAEP.....IV.EFNLLSDRR...........D.LDRLM....SGFR.KMAAVQMSEIVRK..VTDK.PFPAAYTDKVRKIGVVNTG.NKILTRVAAALMDGPAALRHYLIDNFVVEGFTFDDVMNDDE..........ALEAFVRK..ATI.GVWHAS.CSCRM.GRADDP.....MAVVD.NQGRVRGVQGLRVVDASIFPVV.PCANTNFPVLMSA
+#=GR Q89XE7_BRADU/372-556      pAS   .............................................................................................................................................................................*..............................................................
+Q13N79_PARXL/391-574                 SYSR.GRVSLTS..ASPHDEP.....AV.DFNMLSDAR...........D.LERLK....LALR.FGARTLADPMMAQ..HRTT.LLPSSYSPRVASVAVPGVW.NALQRGLLSALLDIAGPLRGWLVRRVVTQGVTLDELLADDH..........ALTRFVTR..SAG.GTWHPC.GTCCM.GAADDP.....LAVCD.ARGAVYGVSGLYVGDASLMPSI.PCANTNVPTIMIA
+#=GR Q13N79_PARXL/391-574      pAS   .............................................................................................................................................................................*..............................................................
+A4FHF4_SACEN/372-512                 AHSR.GALTLTS..ADPAAQP.....VL.DQRMLADPR...........D.LSRMR....AGVR.TLVELARGP...........HA...................................AAI.THGSPDAVNAALLAVVDDDA..........ALDAHLLA..TAV.DGQHLT.SSCRM.GDPAAP.....DTVVD.PRCRVLGVEGLHVVDASIFPSC.PRANTNLATIMAG
+#=GR A4FHF4_SACEN/372-512      pAS   .............................................................................................................................................................................*..............................................................
+A6V9M8_PSEP7/358-495                 VESR.GTMELLA..RHPDAEI.....DV.ALNLLQVPN...........D.TVRLM....AGIE.AALRVVRQA....................................................PLIERVESVTFRDGTPVPDD.........PDVLRAALQ..QHVEPTLHIT.STAPM.GAARDG.....LSVTN.CEGMVWGVEGLRIVDASIYPET.PSVATNPTVIMGA
+A6T1V4_JANMA/364-499                 PNSV.GSVRLAS..RDPRAMP.....VI.RYNFFQDAS...........D.LRRMM....EAVR.LSRRIGKTS...........PFS..................................DLIELEMTPGN.......EIEDDI..........ALQNAVIA..GVD.GYAHPT.STVPM.GNDSDE.....TAVVD.KNGKVRGVSCLHVVDASIMPDI.PSVATNLTTIMLA
+#=GC seq_cons                        Ppoc.GplpLsu..scsts.P.....hl.phsahssst...........D.hpthh....tulc.hstclhpss....................................................hthhshs.......thpsss.............t...t......shhH.h.GospM.Gtsst.......uVVD.sph+VaGlcsLhVsDuSlhPsh.sssssshshhulA
+//

@@ -1,0 +1,60 @@
+# STOCKHOLM 1.0
+#=GF ID     PF02458_seed
+#=GF AC   PF02458.21
+#=GF DE   Transferase family
+#=GF AU   Bateman A;0000-0002-6982-4660
+#=GF SE   Pfam-B_1540 (release 5.4)
+#=GF GA   22.70 22.70;
+#=GF TC   22.70 22.70;
+#=GF NC   22.60 22.60;
+#=GF BM   hmmbuild  HMM.ann SEED.ann
+#=GF SM   hmmsearch --cpu 8 -E 1000 -Z 90746521 HMM pfamseq
+#=GF TP   Family
+#=GF CL   CL0149
+#=GF RN   [1]
+#=GF RM   9426598
+#=GF RT   Characterization and heterologous expression of
+#=GF RT   hydroxycinnamoyl/benzoyl-CoA:anthranilate
+#=GF RT   N-hydroxycinnamoyl/benzoyltransferase from elicited cell
+#=GF RT   cultures of carnation, Dianthus caryophyllus L.
+#=GF RA   Yang Q, Reinhard K, Schiltz E, Matern U;
+#=GF RL   Plant Mol Biol 1997;35:777-789.
+#=GF RN   [2]
+#=GF RM   9681034
+#=GF RT   The terminal O-acetyltransferase involved in vindoline
+#=GF RT   biosynthesis defines a new class of proteins responsible for
+#=GF RT   coenzyme A-dependent acyl transfer.
+#=GF RA   St-Pierre B, Laflamme P, Alarco AM, De Luca V;
+#=GF RL   Plant J 1998;14:703-713.
+#=GF DR   SO; 0100021; polypeptide_conserved_region;
+#=GF CC   This family includes a number of transferase enzymes. These
+#=GF CC   include anthranilate N-hydroxycinnamoyl/benzoyltransferase that
+#=GF CC   catalyses the first committed reaction of phytoalexin
+#=GF CC   biosynthesis [1]. Deacetylvindoline 4-O-acetyltransferase
+#=GF CC   EC:2.3.1.107 catalyses the last step in vindoline biosynthesis
+#=GF CC   is also a member of this family [2]. The motif HXXXD is probably
+#=GF CC   part of the active site. The family also includes trichothecene
+#=GF CC   3-O-acetyltransferase.
+#=GF SQ   7
+#=GS GLC_ARATH/16-448     AC O80816.1
+#=GS SDT_ARATH/11-450     AC O80467.1
+#=GS SHT_ARATH/2-450      AC O64470.1
+#=GS O23392_ARATH/6-435   AC O23392.1
+#=GS BIA1_ARATH/3-424     AC O23393.1
+#=GS O04201_ARATH/6-476   AC O04201.1
+#=GS F4IDH0_ARATH/11-443  AC F4IDH0.1
+GLC_ARATH/16-448                LKVTIKESTLIFPSEETSER.KSMFLSNVDQ.ILNFDVQTV..HFFRPNKEFPPEM.VSEKLRKALVKLMDAYEFLAGRLRVDPSSGRLDVDCNGAG..AGFVTAASDYT.LEELGDLVYPNPAFAQLVTSQLQSLPKDDQ....PLFVFQITSFKCG.GFAMGISTNHTTFDGLSFKTFLENLASLLHEK...PLSTPPCNDRTLLKAR........DPPSV...AFPHHELVK..FQDCETTTVFEATSEHLDFKIFKLSSEQIKKLKERASETSNGN.....................VR...VTGFNVVTALVWRCKALSVAAEEGEETNLERESTILYAVDIRGRLN.PELPPSYTGNAVLTAYAKEKC..KALLEEPFGRIVEMVGEGSKR.ITDEYARSAIDWGEL...............YKGFPH..GEVLVSSWW.KLGFAEVEYPWGKPKYSCPVVYHRKDIV...LLFPDI..DGDSKGVYVLAALPSKEMSKFQHWFEDT
+#=GR GLC_ARATH/16-448     sAS   ........................................................................................................................................................................*............................................................................................................................................................................................................................................................................................*...........................................................
+SDT_ARATH/11-450                LMVEKMLTEMVKPSKHIPQQ..TLNLSTLDN.DPYNEVIYKACYVFKAKNVADDDNRPEALLREALSDLLGYYYPLSGSLKRQESDRKLQLSCGGDGGGVPFTVATANVE.LSSLKNLENIDSDTALNFLPVLHVDIDG.....YRPFALQVTKFECG.GFILGMAMSHAMCDGYGEGHIMCALTDLAGGK..KKPMVTPIWERERLVGK.......PEDDQP...PFVPGD..D..TAASPYLPTDDWVTEKITIR..ADSIRRLKEATLKEYDFSNET.....................I.....TTFEVIGAYLWKSRVKALNLDRDGV......TVLGLSVGIRNVVD.PPLPDGYYGNAYIDMYVPLTA..REVEEFTISDIVKLIKEAKRNAHDKDYLQEELANTEK........IIKMNLTIKGKKD..GLFCLTDWRNIGIFGSMDFGWDEPVNIVPVVPSETARTVNMFMRPSRLESDMVGGVQIVVTLPRIAMVKFKEEMEAL
+#=GR SDT_ARATH/11-450     pAS   ........................................................................................................................................................................*............................................................................................................................................................................................................................................................................................*...........................................................
+SHT_ARATH/2-450                 APITFRKSYTIVPAEPTWSG..RFPLAEWD..QVGTITHIPTLYFYDKPSESFQGN.VVEILKTSLSRVLVHFYPMAGRL.RWLPRGRFELNCNAEG..VEFIEAESEGK.LSDFKDFS..PTPEFENLMPQVNYKNPIET...IPLFLAQVTKFKCG.GISLSVNVSHAIVDGQSALHLISEWGRLARGE..PLETVPFLDRKILWAGE.......PLPPFVSPPKFDHKEFDQPPFLIGETDNVEERKKKTIVVM.LPLSTSQLQKLRSKANGSKHSD.....................PAK.GFTRYETVTGHVWRCACKARGHSPEQP......TALGICIDTRSRME.PPLPRGYFGNATLDVVAASTS..GELISNELGFAASLISKAIKN.VTNEYVMIGIEYLKNQKDLKKFQDLHALGSTEGPFYGNPNLGVVSWL.TLPMYGLDFGWGKEFYTGPGTHDFDGDS...LILPDQ...NEDGSVILATCLQVAHMEAFKKHFYED
+#=GR SHT_ARATH/2-450      pAS   ........................................................................................................................................................................*............................................................................................................................................................................................................................................................................................*...........................................................
+O23392_ARATH/6-435              MKVETISKEIIKPSSPTPNNLQTLQLSIYD..HILPPVYTVAFLFYTKNDLISQEH.TSHKLKTSLSETLTKFYPLAGRI......TGVTVDCTDEG..AIFVDARVNNCPLTEFLKCP..DFDALQQLLPLDVVDNPYVAAATWPLLLVKATYFGCG.GMAIGICITHKIADAASISTFIRSWAATARGENDAAAMESPVFAGANFYPP.......ANEAFK..............LPADEQAGKRSSITKRFVFE.....ASKVEDLRTKAASEETVD.....................QP....TRVESVTALIWKCFVASSKTTTCDH......KVLVQLANLRSKIP.SLLQESSIGNLMFSSVVLSIGRGGEVKIEEAVRDLRKKKEELGTVILDEGGSSDSSSMIGSKL....ANLMLTNYSRLSYETHEPYTVSSWC.KLPLYEASFGWDSPVWVVGNVSPVLGNL..AMLIDSK....DGQGIEAFVTLPEENMSSFEQNPELL
+BIA1_ARATH/3-424                AKLEVTGKEVIKPASPSPRD..RLQLSILD..LYCPGIYVSTIFFYDLITESSEVF..SENLKLSLSETLSRFYPLAGRI......EGLSISCNDEG..AVFTEARTDLL.LPDFLRNL..NTDSLSGFLPTLAAGESPAA...WPLLSVKVTFFGSGSGVAVSVSVSHKICDIASLVTFVKDWATTTAKG...KSNSTIEFAETTIYPP.........PPSH...MYEQFP.....STDSDSNITSKYVLKRFVFE.....PSKIAELKHKAASESVPV.....................P.....TRVEAIMSLIWRCARNSSRSNLLIPR....QAVMWQAMDIRLRIPSSVAPKDVIGNLQSGFSLKKDA.ESEFEIPEIVATFRKNKERVNEMIKESLQGNTIGQSLLS........LMAETVSESTEI..DRYIMSSWC.RKPFYEVDFGSGSPVWVGYASHTIYDNMVGVVLIDSK....EGDGVEAWISLPEEDMSVFVDDQELL
+#=GR BIA1_ARATH/3-424     pAS   ........................................................................................................................................................................*............................................................................................................................................................................................................................................................................................*...........................................................
+O04201_ARATH/6-476              KSVTIISRNRVFPDQKSTLV..DLKLSVSDLPMLSCHYIQKGCLFTCPNLPLPAL...ISHLKHSLSITLTHFPPLAGRLSTSS.SGHVFLTCNDAG..ADFVFAQAKSIHVSDVIAGIDVPDVVKEFFTYDRAVSYEGHN...RPILAVQVTELNDG..VFIGCSVNHAVTDGTSLWNFINTFAEVSRGA..KNVTRQPDFTRESVLISPAVLKVPQGGPKVTFDENAPLRERIFSFSRESIQELKAVVNKKKWLTVDNGEIDGVELLGKQSNDKLNGKENGILTEMLESLFGRNDAVSKPVAVEISSFQSLCALLWRAITRARKLPSSKT......TTFRMAVNCRHRLS.PKLNPEYFGNAIQSVPTFATA..AEVLSRDLKWCADQLNQSVAAHQDGRIRSVVADWEAN..........PR.CFPLGNADG.ASVTMGSSP.RFPMYDNDFGWGRPVAVRSGRSNKFDGK..ISAFPGR...EGNGTVDLEVVLSPETMAGIESDGEFM
+#=GR O04201_ARATH/6-476   pAS   ........................................................................................................................................................................*............................................................................................................................................................................................................................................................................................*...........................................................
+F4IDH0_ARATH/11-443             FHVTTTRKQVITAALPLQDH..WLPLSNLD..LLLPPLNVHVCFCYKKPLHFTNTV.AYETLKTALAETLVSYYAFAGELVTNP.TGEPEILCNNRG..VDFVEAGADVE.LRELNLYD..PDESIAKLVP...IKKHG.......VIAIQVTQLKCG.SIVVGCTFDHRVADAYSMNMFLLSWAEISRSD..VPISCVPSFRRSLLNPR.........RPLVMDPSIDQIYMPVTSLPPPQETTNPENLLASRIYY...IKANALQELQTLASSSKNGK.....................R.....TKLESFSAFLWKLVAEHAAKDPVPIK....TSKLGIVVDGRRRLM.EKENNTYFGNVLSVPFGGQRI..DDLISKPLSWVTEEVHRFLKKSVTKEHFLNLIDWVETCR.....PTPAVSRIYSVGSDDGPAFVVSSGR.SFPVNQVDFGWGSPVFGSYHFPWGGSAG...YVMPMPS.SVDDRDWMVYLHLTKGQLRFIEEEASH.
+#=GR F4IDH0_ARATH/11-443  pAS   ........................................................................................................................................................................*............................................................................................................................................................................................................................................................................................*...........................................................
+#=GC seq_cons                   hpVphhppphIhPup.ospp..pL.LS.hD..hlhs.lhhhshaFachsp.hspt..s.cpLKpuLScsLspaYPLAGRL.h...psclplsCNscG..ssFlpApucsp.Ls-hhph...sssshpthhP.htsp.ps.t...hPlhslQVTpFpCG.GhslGhshsHtlsDuhShhpFlpsaAplu+uc.....sssP.ap+phlhsp.........sP.s....hs.h......hsssppssspchlpc+hshp....pssplpcLpp+Assppsss...........................TphEslsAhlW+shsputtts.st.......oslhhslshRpRls.s.LspsYhGNsh.sshshppu..sElhppplshsschlpctlpp.lsc-hhtssls.htt..........hh.th.cus.c..sthsloSWh.phPhhpsDFGWGpPVasssss.shhssh...hlhPsp....-stuV.lhlsLsptpMstFccchEhh
+//

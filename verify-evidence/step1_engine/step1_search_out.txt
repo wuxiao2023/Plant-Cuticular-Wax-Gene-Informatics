@@ -1,0 +1,143 @@
+# hmmsearch.exe :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  PF02170.hmm
+# target sequence database:        AGO1.pep.fa
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       PF02170_seed  [M=123]
+Accession:   PF02170.29
+Description: PAZ domain
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence    Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------    -----------
+    1.4e-34  107.5   0.3    2.6e-34  106.6   0.3    1.5  1  Pbr001614.1  
+    1.4e-34  107.5   0.3    2.6e-34  106.6   0.3    1.5  1  Pbr028304.1  
+    8.4e-34  104.9   0.1    1.5e-33  104.1   0.1    1.4  1  AT1G48410    
+    2.3e-33  103.6   0.3    3.9e-33  102.8   0.3    1.4  1  Pbr001615.1  
+    2.3e-33  103.6   0.3    3.9e-33  102.8   0.3    1.4  1  Pbr028303.1  
+    2.3e-33  103.6   0.3    3.9e-33  102.8   0.3    1.4  1  Pbr031563.1  
+
+
+Domain annotation for each sequence (and alignments):
+>> Pbr001614.1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  106.6   0.3   2.6e-34   2.6e-34       2     122 ..     451     577 ..     450     578 .. 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 106.6 bits;  conditional E-value: 2.6e-34
+  PF02170_seed   2 dflkelqqkkerr.dfkke....vkkelkglkvltty..nnkrtyridgitedptpestFelkdgee.itvveYfkkkYnielkdpnqplLlvgkkr 90 
+                   +f++el +++ ++  ++++    +kk+l+g+kv++t+  n++r+yri+g+t++ t+e tF+l+++++  +vveYf++ Y+  +k+ ++p+L+vg+++
+   Pbr001614.1 451 EFVNELLNRDISSrPLSDAdrvkIKKALRGIKVEVTHrgNMRRKYRISGLTSQATRELTFPLDQQNTmKSVVEYFHETYGFIIKHTQLPCLQVGNQQ 547
+                   56666665544444333334446***************************************8887746**************************99 PP
+
+  PF02170_seed  91 kkvylppElcrlvegqrykkklmksiaqrtrl 122
+                   +++ylp+E+c++vegqry+ +l  +++q t+l
+   Pbr001614.1 548 RSNYLPMEVCKIVEGQRYSRRL--NERQITAL 577
+                   999*******************..99998876 PP
+
+>> Pbr028304.1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  106.6   0.3   2.6e-34   2.6e-34       2     122 ..     451     577 ..     450     578 .. 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 106.6 bits;  conditional E-value: 2.6e-34
+  PF02170_seed   2 dflkelqqkkerr.dfkke....vkkelkglkvltty..nnkrtyridgitedptpestFelkdgee.itvveYfkkkYnielkdpnqplLlvgkkr 90 
+                   +f++el +++ ++  ++++    +kk+l+g+kv++t+  n++r+yri+g+t++ t+e tF+l+++++  +vveYf++ Y+  +k+ ++p+L+vg+++
+   Pbr028304.1 451 EFVNELLNRDISSrPLSDAdrvkIKKALRGIKVEVTHrgNMRRKYRISGLTSQATRELTFPLDQQNTmKSVVEYFHETYGFIIKHTQLPCLQVGNQQ 547
+                   56666665544444333334446***************************************8887746**************************99 PP
+
+  PF02170_seed  91 kkvylppElcrlvegqrykkklmksiaqrtrl 122
+                   +++ylp+E+c++vegqry+ +l  +++q t+l
+   Pbr028304.1 548 RSNYLPMEVCKIVEGQRYSRRL--NERQITAL 577
+                   999*******************..99998876 PP
+
+>> AT1G48410  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  104.1   0.1   1.5e-33   1.5e-33      19     122 ..     411     519 ..     392     520 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 104.1 bits;  conditional E-value: 1.5e-33
+  PF02170_seed  19 e....vkkelkglkvltty..nnkrtyridgitedptpestFelkdgee.itvveYfkkkYnielkdpnqplLlvgkkrkkvylppElcrlvegqry 108
+                   +    +kk+l+g+kv++t+  n++r+yri+g+t   t+e tF+ +++++  +vveYf++ Y+ ++++ ++p+L+vg++++ +ylp+E+c++vegqry
+     AT1G48410 411 AdrvkIKKALRGVKVEVTHrgNMRRKYRISGLTAVATRELTFPVDERNTqKSVVEYFHETYGFRIQHTQLPCLQVGNSNRPNYLPMEVCKIVEGQRY 507
+                   223359**************************************6664437**************************66666*************** PP
+
+  PF02170_seed 109 kkklmksiaqrtrl 122
+                   +k+l  +++q t+l
+     AT1G48410 508 SKRL--NERQITAL 519
+                   ****..99998876 PP
+
+>> Pbr001615.1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  102.8   0.3   3.9e-33   3.9e-33       3     122 ..     418     543 ..     416     544 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 102.8 bits;  conditional E-value: 3.9e-33
+  PF02170_seed   3 flkelqqkkerr.dfkke....vkkelkglkvltty..nnkrtyridgitedptpestFelkdg.eeitvveYfkkkYnielkdpnqplLlvgkkrk 91 
+                   f+++l +++  +  ++++    +kk+l+g+kv++t+  n++r+yri+g+t++ t+e tF+ +++ +  +vveYf + Y   +++ + p+L+vg++++
+   Pbr001615.1 418 FVTQLLNRDVTHrPLSDSdrvkIKKALRGVKVEVTHrgNMRRKYRISGLTSQATRELTFPVDERgTMKSVVEYFYETYRFVIQHTQWPCLQVGNQQR 514
+                   5666665544434233333345***************************************6552558**************************888 PP
+
+  PF02170_seed  92 kvylppElcrlvegqrykkklmksiaqrtrl 122
+                    +ylp+E+c++vegqry+k+l  +++q t+l
+   Pbr001615.1 515 PNYLPMEVCKIVEGQRYSKRL--NERQITAL 543
+                   88*******************..99998876 PP
+
+>> Pbr028303.1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  102.8   0.3   3.9e-33   3.9e-33       3     122 ..     418     543 ..     416     544 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 102.8 bits;  conditional E-value: 3.9e-33
+  PF02170_seed   3 flkelqqkkerr.dfkke....vkkelkglkvltty..nnkrtyridgitedptpestFelkdg.eeitvveYfkkkYnielkdpnqplLlvgkkrk 91 
+                   f+++l +++  +  ++++    +kk+l+g+kv++t+  n++r+yri+g+t++ t+e tF+ +++ +  +vveYf + Y   +++ + p+L+vg++++
+   Pbr028303.1 418 FVTQLLNRDVTHrPLSDSdrvkIKKALRGVKVEVTHrgNMRRKYRISGLTSQATRELTFPVDERgTMKSVVEYFYETYRFVIQHTQWPCLQVGNQQR 514
+                   5666665544434233333345***************************************6552558**************************888 PP
+
+  PF02170_seed  92 kvylppElcrlvegqrykkklmksiaqrtrl 122
+                    +ylp+E+c++vegqry+k+l  +++q t+l
+   Pbr028303.1 515 PNYLPMEVCKIVEGQRYSKRL--NERQITAL 543
+                   88*******************..99998876 PP
+
+>> Pbr031563.1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  102.8   0.3   3.9e-33   3.9e-33       3     122 ..     418     543 ..     416     544 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 102.8 bits;  conditional E-value: 3.9e-33
+  PF02170_seed   3 flkelqqkkerr.dfkke....vkkelkglkvltty..nnkrtyridgitedptpestFelkdg.eeitvveYfkkkYnielkdpnqplLlvgkkrk 91 
+                   f+++l +++  +  ++++    +kk+l+g+kv++t+  n++r+yri+g+t++ t+e tF+ +++ +  +vveYf + Y   +++ + p+L+vg++++
+   Pbr031563.1 418 FVTQLLNRDVTHrPLSDSdrvkIKKALRGVKVEVTHrgNMRRKYRISGLTSQATRELTFPVDERgTMKSVVEYFYETYRFVIQHTQWPCLQVGNQQR 514
+                   5666665544434233333345***************************************6552558**************************888 PP
+
+  PF02170_seed  92 kvylppElcrlvegqrykkklmksiaqrtrl 122
+                    +ylp+E+c++vegqry+k+l  +++q t+l
+   Pbr031563.1 515 PNYLPMEVCKIVEGQRYSKRL--NERQITAL 543
+                   88*******************..99998876 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (123 nodes)
+Target sequences:                          6  (6392 residues searched)
+Passed MSV filter:                         6  (1); expected 0.1 (0.02)
+Passed bias filter:                        6  (1); expected 0.1 (0.02)
+Passed Vit filter:                         6  (1); expected 0.0 (0.001)
+Passed Fwd filter:                         6  (1); expected 0.0 (1e-05)
+Initial search space (Z):                  6  [actual number of targets]
+Domain search space  (domZ):               6  [number of targets reported over threshold]
+# CPU time: 0.00u 00:00:00.00 Elapsed: 00:00:00.00
+# Mc/sec: inf
+//
+[ok]

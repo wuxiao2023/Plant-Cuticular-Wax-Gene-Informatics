@@ -1,0 +1,87 @@
+# STOCKHOLM 1.0
+#=GF ID     PF03007_seed
+#=GF AC   PF03007.22
+#=GF DE   Wax ester synthase/diacylglycerol acyltransferase catalytic domain
+#=GF PI   UPF0089; WES_acyltransf;
+#=GF AU   Bateman A;0000-0002-6982-4660
+#=GF AU   Auchincloss A;
+#=GF SE   Pfam-B_1896 (release 6.4)
+#=GF GA   23.60 23.60;
+#=GF TC   23.60 23.60;
+#=GF NC   23.50 23.50;
+#=GF BM   hmmbuild  HMM.ann SEED.ann
+#=GF SM   hmmsearch --cpu 8 -E 1000 -Z 90746521 HMM pfamseq
+#=GF TP   Domain
+#=GF CL   CL0149
+#=GF RN   [1]
+#=GF RM   12502715
+#=GF RT   A novel bifunctional wax ester synthase/acyl-CoA:diacylglycerol
+#=GF RT   acyltransferase mediates wax ester and triacylglycerol
+#=GF RT   biosynthesis in Acinetobacter calcoaceticus ADP1.
+#=GF RA   Kalscheuer R, Steinbuchel A;
+#=GF RL   J Biol Chem. 2003;278:8075-8082.
+#=GF RN   [2]
+#=GF RM   31559109
+#=GF RT   Structural and Biochemical Studies of a Biocatalyst for the
+#=GF RT   Enzymatic Production  of Wax Esters.
+#=GF RA   Petronikolou N, Nair SK;
+#=GF RL   ACS Catal. 2018;8:6334-6344.
+#=GF DR   INTERPRO; IPR004255;
+#=GF DR   SO; 0000417; polypeptide_domain;
+#=GF CC   This domain is found in wax ester synthases/diacylglycerol
+#=GF CC   O-acyltransferases (WS/DAGs), largely found in bacteria, plants
+#=GF CC   and animals. They catalyse the condensation of a fatty alcohol
+#=GF CC   and a fatty acyl-Coenzyme A (acyl-CoA) and they can also
+#=GF CC   catalyse the transesterification of acyl-CoAs with
+#=GF CC   diacylglycerols. These are bifunctional enzymes (WS/DAGs) that
+#=GF CC   share low overall sequence similarity but all WS/DGATs share a
+#=GF CC   conserved HHXXXDG motif, which is also found in other
+#=GF CC   acyltransferases [1,2]. This entry represents the N-terminal
+#=GF CC   catalytic domain of WS/DAGs which contains the conserved HHXXXDG
+#=GF CC   motif. It consists of a mixed beta-sheet flanked by four
+#=GF CC   alpha-helices and a small antiparallel beta-sheet [2].
+#=GF SQ   15
+#=GS TGS1_MYCTU/4-256    AC P9WKC9.1
+#=GS Y2484_MYCTU/6-282   AC P9WKB3.1
+#=GS Q7AQ82_MYCLE/9-282  AC Q7AQ82.1
+#=GS Y1425_MYCTU/4-264   AC P9WKC1.1
+#=GS Y1760_MYCTU/38-298  AC P9WKB9.1
+#=GS Y3087_MYCTU/4-268   AC P9WKB1.1
+#=GS Y221_MYCTU/4-263    AC P9WKB7.1
+#=GS TGS3_MYCTU/5-270    AC P9WKC5.1
+#=GS Q9RIU8_STRCO/6-253  AC Q9RIU8.1
+#=GS Y2285_MYCTU/4-256   AC P9WKB5.1
+#=GS Y895_MYCTU/32-296   AC P9WKA3.1
+#=GS Y3740_MYCTU/1-257   AC P9WKA5.1
+#=GS TGS2_MYCTU/4-262    AC P9WKC7.1
+#=GS TGS4_MYCTU/5-273    AC P9WKC3.1
+#=GS Y3480_MYCTU/8-298   AC P9WKA7.1
+TGS1_MYCTU/4-256               LTTLDAGFLKAEDVDR..HVSLAIGALAVIEGPAP......DQEAFLSSLAQRLRPCTRFGQRLRLRPFDLGAPKWVDDPDFDLGRHVWRIALPRPGNEDQLFELIADLMARRLDRGRPLWEVWVIEG.LADSKWAILTKLHHCMADGIAATHLLAGLSDESMSDSFASNIHTTMQSQ....SASVRRGG..................FRVNPSEALTASTAVMAGIVRAAKGASEI...........AAGVLSPAAS.........SLN.GPISDLR....RYSAAKVPLADVEQVCRKFDVTINDVA
+#=GR TGS1_MYCTU/4-256    sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Y2484_MYCTU/6-282              ..ESPRLSDELGPVDYLMHRGEANPRTRSGIMALELLDGTPDWDRFRTRFENASRRVLRLRQKVVVPTLPTAAPRWVVDPDFNLDFHVRRVRVSGPATLREVLDLAEVILQSPLDISRPLWTATLVEG.MADGRAAMLLHVSHAVTDGVGGVEMFAQIYDLERDPPPRSTPPQPIPEDL..SPNDLMRRG..................INHLPIAVVGGVLDALSGAVSMAGRAVLEPV........STVSGILGYARSGIRVLNRAAEP.SPLLRRRSLTTRTEAIDIRLADLHKAAKAGGGSINDAY
+#=GR Y2484_MYCTU/6-282   sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Q7AQ82_MYCLE/9-282             .....GPFDELGALDYLLHRGEANPRTRAGIMAVELLDTTPDWNRFRSRIEDVSQRVLRLRQKVVVPTLPTAAPRWVVDPDFELDFHVRRVRVPDPGTLREVFDLAEVIQQSPMDVSRPLWTATLVEG.LAAGRAAMLLQISHAITDGVGSVEMFAEMYDLERDPPSRPRSPQPIPQDL..SRNDLMLQG..................INHLPVALAGGVVGGLSGVASVAGRAILRPA........STVSGVVGYVRSGIRVLSQAAEP.SPLLRQRSLATRTEAIEIQLSDLHKAAKAGDGSINDAY
+Y1425_MYCTU/4-264              LSSVDAAFWSAETAGWHMHVGALAICDPSDAPEYS.......FQRLRELIIERLPEIPQLRWRVTGAPLGLDRPWFVEDEELDIDFHIRRIGVPAPGGRRELEELVGRLMSYKLDRSRPLWELWVIEG.VEGGRIATLTKMHHAIVDGVSGAGLGEILLDITPEPRPPQQETVGFVGFQI.PGLERRAIG....................ALINVGIMTPFRIVRLLEQTVRQQIAALG........VAGKPARYFEAP......KTRFN.APVSPHR....RVTGTRVELARAKAVKDAFGVKLNDVV
+#=GR Y1425_MYCTU/4-264   sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Y1760_MYCTU/38-298             LSGLDAFFLYMETPSQPLNVCCVLELDTSTMPGGY......TYGRFHAALEKYVKAAPEFRMKLADTELNLDHPVWVDDDNFQIRHHLRRVAMPAPGGRRELAEICGYIAGLPLDRDRPLWEMWVIEGGARSDTVAVMLKVHHAVVDGVAGANLLSHLCSLQPDAPAPQPVRGTGGGN....VLQIAASG...................LEGFASRPVRLATVVPATVLTLVRTLLRAR........EGRTMAAPFSAP......PTPFN.GPLGRLR....NIAYTQLDMRDVKRVKDRFGVTINDVV
+#=GR Y1760_MYCTU/38-298  sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Y3087_MYCTU/4-268              LNGVDALMLYLDGGSAYNHTLKISVLDPSTDPDGW......SWPKARQMFEERAHLLPVFRLRYLPTPLGLHHPIWVEDPEFDLDAHVRRVVCPAPGGMAEFCALVEQIYAHPLDRDRPLWQTWVVEG.LDGGRVALVTLLHHAYSDGVGVLDMLAAFYNDTPDEAPVVAPPWEPPPLP...STRQRLGW..................ALRDLPSRLGKIAPTVRAVRDRVRIEREFAK.......DGDRRVPPTFDRSA....PPGPFQ.RGLSRSR....RFSCESFPLAEVREVSKTLGVTINDVF
+#=GR Y3087_MYCTU/4-268   sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Y221_MYCTU/4-263               LSGWDAVLLYSETPNVHMHTLKVAVIELDSDRQEFG......VDAFREVIAGRLHKLEPLGYQLVDVPLKFHHPMWREHCQVDLNYHIRPWRLRAPGGRRELDEAVGEIASTPLNRDHPLWEMYFVEG.LANHRIAVVAKIHHALADGVASANMMARGMDLLPGPEVGRYVPD.PAPT....KRQLLS.A..................AFIDHLRHLGRIPATIRYTTQGLGRVRRSSR.......KLSPALTMPFTPP......PTFMN.HRLTPER....RFATATLALIDVKATAKLLGATINDMV
+#=GR Y221_MYCTU/4-263    sAS   ..............................................................................................................................................*......................................................................................................................................................................
+TGS3_MYCTU/5-270               LSASDASFYQLENTATPMYVGLLLILRRPRAGLSY........EALLETVEQRLPQIPRYRQKVQEVKLGLARPVWIDDRDFDITYHVRRSALPSPGSDEQLHELIARLAARPLDKSRPLWEMYLVEG.LEKNRIALYTKSHQALINGVTALAIGHVIADRTRRPPAFPEDIWVPERDPGTTRLLLRAVG.................DWLVRPGAQLQAVGSAVAGLVTNSGQLVETGRKV....LDIARTVARGTAP.......SSPLN.ATVSRNR....RFTVARASLDDYRTVRARYDCDSTTW.
+Q9RIU8_STRCO/6-253             LAPLDLAFWNIESAEHPMHLGALGVFEADSPTAGALAADLLAARAPAVPGLRMRIRDTWQPPMALRRPFAFGGATREPDPRFDPLDHVR...LHAPAT..DFHARAGRLMERPLERGRPPWEAHVLPG.ADGGSFAVLFKFHHALADGLRALTLAAGVLDPMDLPAPRPRPEQ.PPRG.....LLPD.............................VRALPDRLRGALSDAGRALDIG..........AAAALSTLDVR......SSPALTAASSGTR....RTAGVSVDLDDVHHVRKTTGGTVNDVL
+Y2285_MYCTU/4-256              LSPLDQMFARMEAPRTPMHIGAFAVFDLP.KGAPRR.....FIRDLYEAISQLAFLPFPFDS...VIAGGASMAYWRQVQ.PDPSYHVRLSALPYPGTGRDLGALVERLHSTPLDMAKPLWELHLIEG.LTGRQFAMYFKAHHCAVDGLGGVNLIKSWLTTDPEAPPGSGKPE.PFGD....DYDLAS......................VLAAATTKRAVEGVSAVSELAGRLSSMVL.......GANSSVRAALTTP......RTPFN.TRVNRHR....RLAVQVLKLPRLKAVAHATDCTVNDVI
+#=GR Y2285_MYCTU/4-256   sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Y895_MYCTU/32-296              MAAADALFLWAETPTRPLHVGALAVLSQPDNGTGR......YLRKVFSAAVARQQVAPWWRRRPHRSLTSLGQWSWRTETEVDLDYHVRLSALPPRAGTAELWALVSELHAGMLDRSRPLWQVDLIEG.LPGGRCAVYVKVHHALADGVSVMRLLQRIVTADPHQRQMPTLWEVPAQASVAKHTAPRGSS..................RPLTLAKGVLGQARGVPGMVRVVADTTWRAA........QCRSGPLTLAAP......HTPLN.EPIAGAR....SVAGCSFPIERLRQVAEHADATINDVV
+#=GR Y895_MYCTU/32-296   sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Y3740_MYCTU/1-257              MSPIDALFLSAESREHPLHVGALQLFEPP.AGAGRG.....FVRETYQAMLQCREIAPLFRKRPTSLHGALINLGWSTDADVDLGYHARRSALPAPGRVRELLELTSRLHSNLLDRHRPLWETHVIEG.LRDGRFAIYSKMHHALVDGVSGLTLMRQPMTTDPIEGKLRTAWS.PATQ....HTAIKRR.....................RGRLQQLGGMLGSVAGLAPSTLRLARSAL........IEQQLTLPFGAP......HTMLN.VAVGGAR....RCAAQSWPLDRVKAVKDAAGVSLNDVV
+#=GR Y3740_MYCTU/1-257   sAS   ..............................................................................................................................................*......................................................................................................................................................................
+TGS2_MYCTU/4-262               MMPNDSMFLFIESREHPMHVGGLSLFEPP.QGAGPE.....FVREFTERLVANDEFQPMFRKHPATIGGGIARVAWAYDDDIDIDYHVRRSALPSPGRVRDLLELTSRLHTSLLDRHRPLWELHVVEG.LNDGRFAMYTKMHHALIDGVSAMKLAQRTLSADPDDAEVRAIWNLPPRP....RTRPPSDG....................SSLLDALFKMAGSVVGLAPSTLKLARAAL........LEQQLTLPFAAP......HSMFN.VKVGGAR....RCAAQSWSLDRIKSVKQAAGVTVNDAV
+#=GR TGS2_MYCTU/4-262    sAS   ..............................................................................................................................................*......................................................................................................................................................................
+TGS4_MYCTU/5-273               .NPIDLSFLLLERANRPNHMAAYTIFEKP.KGQKSS.....FGPRLFDAYRHSQAAKPFNHK...LKWLGTDVAAWETVE.PDMGYHIRHLALPAPGSMQQFHETVSFLNTGLLDRGHPMWECYIIDG.IERGRIAILLKVHHALIDGEGGLRAMRNFLSDSPDDTTLAGPWMSAQGADRPRRTPATVSRRAQ............LQGQLQGMIKGLTKLPSGLFGVSADAADLGAQALS......LKARKASLPFTAR......RTLFNNTAKSAAR....AYGNVELPLADVKALAKATGTSVNDVV
+#=GR TGS4_MYCTU/5-273    sAS   ..............................................................................................................................................*......................................................................................................................................................................
+Y3480_MYCTU/8-298              LGPQDMFFLYSESSTTMMHVGALMPFTPP.SGAPPD.....LLRQLVDESKASEVVEPWSLRLSHPELLYHPTQSWVVDDNFDLDYHVRRSALASPGDERELGIPVSRLHSHALDLRRPPWEVHFIEG.LEGGRFAIYIKMHHSLIDGYTGQKMLARSLSTDPHDTTHPLFFNIPTPGRSPADTQDSVGGGLIAGAGNVLDGLGDVVRGLGGLVSGVGSVLGSVAGAGRSTFELTKALVNAQLRSDHEYRNLVGSVQAP......HCILN.TRISRNR....RFATQQYPLDRLKAIGAQYDATINDVA
+#=GR Y3480_MYCTU/8-298   sAS   ..............................................................................................................................................*......................................................................................................................................................................
+#=GC seq_cons                  LushDuhFLhhEsssp.hHlGslslh-hsttsss........hcchhpshtpptphhPhhRp+shshsLuhspstWssDs-hDlsaHVRRsALPuPGshRELt-LlucLtupsLDRuRPLWEsallEG.LssGRhAlhhKhHHAlsDGVuuhplhtphhstsPcssshssshp.Psss....csphpstu....................tshsstlsslssuVsGlspssschsptuh.........spssshsasss......poshN.sslutpR....RhustplsLs-l+pVscshGsTlNDVl
+//

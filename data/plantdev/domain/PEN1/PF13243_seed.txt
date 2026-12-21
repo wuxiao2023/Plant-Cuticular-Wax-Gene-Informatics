@@ -1,0 +1,81 @@
+# STOCKHOLM 1.0
+#=GF ID     PF13243_seed
+#=GF AC   PF13243.13
+#=GF DE   Squalene-hopene cyclase C-terminal domain
+#=GF PI   Prenyltrans_1;
+#=GF AU   Coggill P;0000-0001-5731-1588
+#=GF SE   Jackhammer:O27751; manual
+#=GF GA   26.10 26.10;
+#=GF TC   26.10 26.10;
+#=GF NC   26.00 26.00;
+#=GF BM   hmmbuild  HMM.ann SEED.ann
+#=GF SM   hmmsearch --cpu 8 -E 1000 -Z 90746521 HMM pfamseq
+#=GF TP   Repeat
+#=GF WK   Prenyltransferase
+#=GF CL   CL0059
+#=GF RN   [1]
+#=GF RM   9931258
+#=GF RT   The structure of the membrane protein squalene-hopene cyclase at
+#=GF RT   2.0 A resolution.
+#=GF RA   Wendt KU, Lenhart A, Schulz GE;
+#=GF RL   J Mol Biol. 1999;286:175-187.
+#=GF RN   [2]
+#=GF RM   12747780
+#=GF RT   Binding structures and potencies of oxidosqualene cyclase
+#=GF RT   inhibitors with the homologous squalene-hopene cyclase.
+#=GF RA   Lenhart A, Reinert DJ, Aebi JD, Dehmlow H, Morand OH, Schulz GE;
+#=GF RL   J Med Chem. 2003;46:2083-2092.
+#=GF RN   [3]
+#=GF RM   12617471
+#=GF RT   Subcellular localization of oxidosqualene cyclases from
+#=GF RT   Arabidopsis thaliana, Trypanosoma cruzi, and Pneumocystis
+#=GF RT   carinii expressed in yeast.
+#=GF RA   Milla P, Viola F, Oliaro Bosso S, Rocco F, Cattel L, Joubert BM,
+#=GF RA   LeClair RJ, Matsuda SP, Balliano G;
+#=GF RL   Lipids. 2002;37:1171-1176.
+#=GF DR   INTERPRO; IPR032696;
+#=GF DR   SO; 0001068; polypeptide_repeat;
+#=GF CC   Squalene-hopene cyclase, EC:5.4.99.17, catalyses the cyclisation
+#=GF CC   of squalene into hopene in bacteria.  This reaction is part of a
+#=GF CC   cationic cyclisation cascade, which is homologous to a key step
+#=GF CC   in cholesterol biosynthesis. This family is the C-terminal half
+#=GF CC   of the molecule.
+#=GF SQ   12
+#=GS L0DEH3_SINAD/332-650  AC L0DEH3.1
+#=GS D1C5C0_SPHTD/294-611  AC D1C5C0.1
+#=GS SQHC_ALIAD/308-626    AC P33247.4
+#=GS A0LLW2_SYNFM/367-684  AC A0LLW2.1
+#=GS Q74FC1_GEOSL/355-673  AC Q74FC1.1
+#=GS A5GB12_GEOUR/355-673  AC A5GB12.1
+#=GS B3E4L3_TRIL1/358-676  AC B3E4L3.1
+#=GS A1AN91_PELPD/355-673  AC A1AN91.1
+#=GS Q1IQV9_KORVE/323-641  AC Q1IQV9.1
+#=GS F9ZR90_ACICS/323-641  AC F9ZR90.1
+#=GS E3I0A3_RHOVT/343-666  AC E3I0A3.1
+#=GS B6JG70_AFIC5/319-641  AC B6JG70.1
+L0DEH3_SINAD/332-650             VSPVWDTAIAAIALADAKVPDYHPALLRAGRWLLEKEVR.V.AGDWQVRRPGVEPSGWHFQFHNERYPDIDDTAMVLLALQRT.AL.A.KTPEVKAATARGVNWLLSMQNRDGGWAAFDVDIDNEVLTKVPFADHNAMLDPSCADITARILECLGTLGY.R.DDHPAVARALNYLWKTQEPQGCWYGRWGVNYIYGTWQVLQGLKALD.YP..MDHPALQKAADWLESVQQADGGWGESCQSYD.DPSWMGR.GEPTASQTAWAVLGLVSAGRGRGEAASRGTAYLQATQREDGTWDEGPYTGTGFPRVFYLKYHLYRIYFPLMAMSRYQA
+#=GR L0DEH3_SINAD/332-650  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+D1C5C0_SPHTD/294-611             TSPVWDTAWAVLALRRAGLPREHPRLALAVDWLLQEQIP.G.GGDWQVRTGTIPGGGWAFEFDNDHYPDIDDTAVVVLAL..L.EA.G.HEDRVRNAVERAARWILAMRSTDGGWGAFDRDNAREVIHRLPIADFGTLIDPPSEDVTAHVLEMLARLSF.P.STDPVVARGLEFLQQTQRPDGAWFGRWGVNYIYGTWCAVSALTAFADTD.ATARAMVPRAVAWLLDRQNADGGWGETCGSYE.DPNLAGV.GRSTPSQTAWAVLALQAAGLGQHPACRRGLDFLRERQ.VGGTWEEREHTGTGFPGDFFINYHLYRHVFPTMALAGAAT
+#=GR D1C5C0_SPHTD/294-611  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+SQHC_ALIAD/308-626               ISPVWDTGLAVLALRAAGLPADHDRLVKAGEWLLDRQIT.V.PGDWAVKRPNLKPGGFAFQFDNVYYPDVDDTAVVVWALNTL.RL.P.DERRRRDAMTKGFRWIVGMQSSNGGWGAYDVDNTSDLPNHIPFCDFGEVTDPPSEDVTAHVLECFGSFGY.D.DAWKVIRRAVEYLKREQKPDGSWFGRWGVNYLYGTGAVVSALKAVG.ID..TREPYIQKALDWVEQHQNPDGGWGEDCRSYE.DPAYAGK.GASTPSQTAWALMALIAGGRAESEAARRGVQYLVETQRPDGGWDEPYYTGTGFPGDFYLGYTMYRHVFPTLALGRYKQ
+#=GR SQHC_ALIAD/308-626    AS    ......................................................................*....................................................................................................................................................................................................................................................................
+A0LLW2_SYNFM/367-684             VSPVWDTALTVLSMLDAGVAAEHPGLEKAGRWLLENQVL.T.GGDWQIKNDSL.PGGWAFEFYNTRYPDVDDSAVVLSTLNRF.NA.E.RVEGLEFAKCRGMEWCLSMQSSNGGWAAFDKDNTLEILNRIPFADQEAMVDYPTADVTGRVLEAMGYLGY.D.GSHPRARKAIQFLKKRQERDGCWWGRWGVNYIYGTWSVLKGLISIG.ED..PRAAYIRAAVRWVKDHQNSDGGWGETCESYE.NPELRGQ.GPSTPSQTAWALMSLIACGEMKSQEASRGIQYLLRTQKRDGTWEELHFTGTGFPKHFYIRYHNYRNCFPLMALGQYLR
+#=GR A0LLW2_SYNFM/367-684  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+Q74FC1_GEOSL/355-673             VSPVWDTALGLMAMVDSGVPTDHPSLSKAAQWLLDREVR.R.PGDWKIKCPDLEPGGWAFEFMNDWYPDVDDSGIVMMAIKNV.KV.K.DQRAKEDTITRGIAWCLGMQSKNGGWGAFDKDNTKHILNKIPFADLEALIDPPTADLTGRMLELMGTYGY.P.KDHPAAVRALKFIRETQEPDGPWWGRWGVNYIYGTWSVMSGLAAFG.ED..MSQPWIRKAVDWLVEHQNEDGGWGECCESYA.DPRLAGV.GPSTASQTGWALLTLLAAGEVASSSVVRGVQYLLDTQKPDGTWDEDAFTGTGFPKFFMIKYHIYRNCFPLMALGRYRT
+#=GR Q74FC1_GEOSL/355-673  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+A5GB12_GEOUR/355-673             ISPIWDTALALKALVDSDVPTDHPALVKAAQWLLDKEVR.K.PGDWKIKCPELESGGWAFEFLNDWYPDVDDSGFVMMALKDV.AV.K.DRKSMDGAIKRGINWCLGMQSKNGGWGAFDKDNTKYLLNKIPFADLEALIDPPTADLTGRMLELMGTFGY.S.KDYPAAVRALEFIKKNQEPEGSWWGRWGVNYIYGTWSVLGGLAAIG.ED..LNQPYIRKAVNWLKSRQNMDGGWGETCESYH.DTSLAGI.GESTPSQTGWALLSLMSAGEANSSTVARGIQYLIANQKSDGTWDEEQYTGTGFPKFFMIKYHIYRNCFPLTALGTYRK
+#=GR A5GB12_GEOUR/355-673  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+B3E4L3_TRIL1/358-676             ISPVWDTALVLQAMQEASVPLDHPSLIKASQWLLDREVR.I.KGDWKIKSPDLEPGGWAFEFQNDWYPDVDDSTAVMIAIKDI.KV.K.NTKARQDAIRRGIDWCLGMQSENGGWAAFDKDNTKHMLNKIPFADLEALIDPPTADLTGRMLELMGNFGY.T.KDHPQAVSALEFLKNEQEPEGPWFGRWGVNYIYGTWYVLIGLEAIG.ED..MNSPYIKKSVNWIKSRQNLDGGWGEVCDSYW.DRTLMGC.GPSTASQTSWALMALMAAGEVGCQAVERGIQYLLATQNSDGTWDEEAFTGTGFPKYFMIKYHIYRNCFPLTALGRYRR
+#=GR B3E4L3_TRIL1/358-676  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+A1AN91_PELPD/355-673             VSPVWDTALALVALQEADVPADHPALVKAAQWLLNLEVR.R.KGDWQVKCPELEPGGWAFEFLNDWYPDVDDSGFVMLSIKNI.KV.R.DRKHREEAIKRGIAWCLGMQSENGGWGAFDRNNTKYLLNKIPFADLEALIDPPTADLTGRMLELMGNFDY.P.KSHPAAERALAFLKKEQESEGPWWGRWGVNYLYGTWSVLCGLEAIG.ED..MNQPYIRKAVNWIKSRQNNDGGWGEVCESYF.DRSLMGS.GPSTASQTGWALLALMAAGEANSRAAAQGVKYLLETQNEDGTWDEDAFTGTGFPKFFMIKYHIYRNCFPLTALGRYRR
+#=GR A1AN91_PELPD/355-673  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+Q1IQV9_KORVE/323-641             MSPVWDTAYALYALGEAGVPGSDPRMQKAAEWMLKKQVT.H.KGDWAVKVRNVQPGGWYFEFNNEFYPDVDDTAQVILSLNHV.RT.S.NERYQDDTVKRALDWQLAMQCKNGGWASFDKDNNKMVFQYIPFADHNAMLDPATVDITGRVLEALSHHGY.S.LKDKVVQRAVKFIQSEQEPDGSWFGRWGVNYIYGTMLCLRGLAAVG.VD..HHEPMVQQAAEWLRMVQNPDGGWGESVGSYD.DPKLRGQ.GPSTASQTAWAVMGLLAANDLRSDSVTRGIAWLLENQKPNGSWWEKWITGTGFPRVFYLKYTMYAEYFPLIAFAEYLR
+#=GR Q1IQV9_KORVE/323-641  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+F9ZR90_ACICS/323-641             VSPVWDTCLALHALLEADGDVS.EAARRSMQWLLDRQIT.DAPGDWRERRPHLAGGGWAFQYANPYYPDLDDTAAVAWALARA.RR.P.ED...RPAVERAANWLAGMQSRNGGFGAYDVDNTYYYLNEIPFADHKALLDPPTADVSGRVLAFLAILDR.E.QDAPVRARLIQYLLREQEPSGAWFGRWGTNYIYGTWSVLMGMAELR.DPGAEVRDAMARAAHWLRSVQQDDGGWGESNDSYA.DPGLAGLGQESTAAQTAWACLALMAAGDSDSESLRRGIQWLQRHQEQPGDWQDPYFNAPGFPRVFYLTYHGYKIYFPLWALARYRN
+#=GR F9ZR90_ACICS/323-641  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+E3I0A3_RHOVT/343-666             VSPVWDTGLAAHALLETGGEAEREAAQRGLEWLKPLQVLDV.KGDWADQKPDVRPGGWAFQYANPHYPDVDDTAVVALALDRAAHL.PGSHADSEQSVARAKEWVSGLQSKNGGWGAFDADNTCYYLNNIPFSDHGALLDPPTVDVSARCVSMLAQLGEKP.DTNATMKRGIDYILSEQEKDGSWFGRWGSNYIYGTWSALCALNAAG.VA..HESAAMRRAVAWLVSIQNEDGGWGEDGSSYKLDYKGYEK.SPSTASQTSWALLGLMAAGEVDNPAVKRGIAWLVANQNEAGTWKEERHNAPGFPRVFYLIYHGYSKYFPLWALARYRN
+#=GR E3I0A3_RHOVT/343-666  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+B6JG70_AFIC5/319-641             VSPVWDTALAAHSMLESGEAADIEAAKAGLDWLLPRQVL.DLKGDWADKRPDVRPGGWAFQYNNAHYPDLDDTAVVVMAMDRV.RRLD.GTTKYDEAIARATEWILGLQSENGGWAAFDADNLEYYLNNIPFADHGALLDPPTEDVTARCLSMLAQLGD.TLETSEPMRRGVEYLRKTQLPDGSWFGRWGINYVYGTWSVLCALNAVG.VP..HDDPMIAKAADWLESIQNEDGGWGEDGNSYKLNYKGYER.AATTASQTAWATLALMAAGRVDRDATQRGIDNLVQSQEADGFWGEPYYTGGGFPRVFYLRYHGYSKFFPLWAMARYRN
+#=GR B6JG70_AFIC5/319-641  pAS   ......................................................................*....................................................................................................................................................................................................................................................................
+#=GC seq_cons                    lSPVWDTALAlhALh-AulPs-HPuLh+AupWLLc+pVp.t.tGDWplKpPslcPGGWAFpFtNsaYPDVDDoAhVhhALpcl.+h.t.cpcthcsAlpRuhpWhLGMQScNGGWuAFDtDNTphlLN+IPFADhpALlDPPTsDlTuRhLEhhuphGY.s.cspPsstRAlcaLpcpQEP-GsWaGRWGVNYIYGTWuVLpGLtAlG..D..hspPhlp+AlsWLcshQNtDGGWGEsCpSYc.DspLhGp.GsSTASQTuWAlLuLhAAG-spupuspRGlpaLlpsQctDGTW-EthaTGTGFP+hFal+YHhYRphFPLhALuRY+p
+//

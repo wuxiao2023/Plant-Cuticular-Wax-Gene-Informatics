@@ -1,0 +1,91 @@
+# STOCKHOLM 1.0
+#=GF ID     PF08392_seed
+#=GF AC   PF08392.19
+#=GF DE   FAE1/Type III polyketide synthase-like protein
+#=GF AU   Fenech M;0000-0001-7933-4617
+#=GF SE   Pfam-B_1177 (release 18.0)
+#=GF GA   27.00 27.00;
+#=GF TC   27.00 27.00;
+#=GF NC   26.90 26.90;
+#=GF BM   hmmbuild  HMM.ann SEED.ann
+#=GF SM   hmmsearch -E 1000 --cpu 8 -Z 90746521 HMM pfamseq
+#=GF TP   Family
+#=GF CL   CL0046
+#=GF RN   [1]
+#=GF RM   12139488
+#=GF RT   Alteration of reaction and substrate specificity of a bacterial
+#=GF RT   type III polyketide synthase by site-directed mutagenesis.
+#=GF RA   Funa N, Ohnishi Y, Ebizuka Y, Horinouchi S;
+#=GF RL   Biochem J 2002;367:781-789.
+#=GF DR   INTERPRO; IPR013601;
+#=GF DR   SO; 0100021; polypeptide_conserved_region;
+#=GF CC   The members of this family are described as 3-ketoacyl-CoA
+#=GF CC   synthases, type III polyketide synthases, fatty acid elongases
+#=GF CC   and fatty acid condensing enzymes, and are found in both
+#=GF CC   prokaryotic and eukaryotic (mainly plant) species. The region
+#=GF CC   featured in this family contains the active site residues, as
+#=GF CC   well as motifs involved in substrate binding [1].
+#=GF SQ   22
+#=GS Q688V9_ORYSJ/93-381      AC Q688V9.1
+#=GS KCS17_ARATH/74-363       AC O65677.1
+#=GS KCS16_ARATH/71-366       AC Q9SYZ0.1
+#=GS M4F0P0_BRACM/70-368      AC M4F0P0.1
+#=GS Q6Z6C7_ORYSJ/95-384      AC Q6Z6C7.1
+#=GS KCS11_ARATH/92-381       AC O48780.1
+#=GS Q6F365_ORYSJ/100-389     AC Q6F365.1
+#=GS KCS14_ARATH/52-334       AC Q9SS39.1
+#=GS M4EUY8_BRACM/106-388     AC M4EUY8.1
+#=GS Q6TMJ4_DICDI/114-404     AC Q6TMJ4.1
+#=GS Q6K558_ORYSJ/43-332      AC Q6K558.1
+#=GS Q75M74_ORYSJ/23-315      AC Q75M74.1
+#=GS A0A0E0NMP2_ORYRU/23-314  AC A0A0E0NMP2.1
+#=GS Q9FW59_ORYSJ/25-322      AC Q9FW59.1
+#=GS KCS3_ARATH/23-313        AC Q9LQP8.3
+#=GS KCS19_ARATH/24-318       AC Q9LZ72.1
+#=GS Q9XEP1_SORBI/93-380      AC Q9XEP1.1
+#=GS A0A0E0PW34_ORYRU/79-372  AC A0A0E0PW34.1
+#=GS Q8LQT7_ORYSJ/61-349      AC Q8LQT7.1
+#=GS Q5Z6S3_ORYSJ/79-368      AC Q5Z6S3.1
+#=GS KCS7_ARATH/38-328        AC Q9C992.1
+#=GS KCS21_ARATH/42-333       AC Q9FH27.1
+Q688V9_ORYSJ/93-381                 YVLTRPR.PVYLVDFACYKPPDKLKVRFDEFLHHSKLC.GF.SDDC.........LEFQRKILERSGLSEETYVPEAMHLIPPE..P..TMANARAEAESVMFGALDKLFKFT......GVKPKDVGVLVVNCSLFNPTPSLSAMIVNKYKLRGNIKSFNLGGMGCSAGVIAVDLARDMLQ.VHR.NTYAVVVSTENITQNWYFGNRKSMLIPNCLFRVGGAAVLLSN..RGADRRRAKYALKHVVRTHKGADNKAFNCVYQEQDDEGKTGVSLS..KDLMAIAGGALKTNITTLGPLVLPFSEQLLFFAT.LVAKKL
+#=GR Q688V9_ORYSJ/93-381      pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+KCS17_ARATH/74-363                  FFMSRPR.SIYLLDYSCYLPPSSQKVSYQKFMNNSSLIQDF.SETS.........LEFQRKILIRSGLGEETYLPDSIHSIPPR..P..TMAAAREEAEQVIFGALDNLFENT......KINPREIGVLVVNCSLFNPTPSLSAMIVNKYKLRGNIKSFNLGGMGCSAGVIAVDLASDMLQ.IHR.NTFALVVSTENITQNWYFGNKKAMLIPNCLFRVGGSAVLLSN..KPLDRKRSKYKLVHTVRTHKGSDENAFNCVYQEQDECLKTGVSLS..KDLMAIAGEALKTNITSLGPLVLPISEQILFFAT.FVAKRL
+#=GR KCS17_ARATH/74-363       pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+KCS16_ARATH/71-366                  YLMTRPK.PVYLVDFSCYLPPSHLKASTQRIMQHVRLVREA.GAWKQES...DYLMDFCEKILERSGLGQETYVPEGLQTLPLQ..Q..NLAVSRIETEEVIIGAVDNLFRNT......GISPSDIGILVVNSSTFNPTPSLSSILVNKFKLRDNIKSLNLGGMGCSAGVIAIDAAKSLLQ.VHR.NTYALVVSTENITQNLYMGNNKSMLVTNCLFRIGGAAILLSN..RSIDRKRAKYELVHTVRVHTGADDRSYECATQEEDEDGIVGVSLS..KNLPMVAARTLKINIATLGPLVLPISEKFHFFVR.FVKKKF
+#=GR KCS16_ARATH/71-366       pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+M4F0P0_BRACM/70-368                 YIATRPK.PVYLVEYSCYLPPTHCRSSISKVMDIFYQVRKA.DPSRNGTCDDSSWLDFLRKIQERSGLGDETHGPEGLLQVPPR..K..TFAAAREETEQVIIGALENLFKNT......NVNPKDIGILVVNSSMFNPTPSLSAMVVNTFKLRSNVRSFNLGGMGCSAGVIAIDLAKDLLH.VHK.NTYALVVSTENITYNIYAGDNRSMMVSNCLFRVGGAAILLSN..KPGDRRRSKYELVHTVRTHTGADDKSFRCVQQGDDENGKTGVSLS..KDITDVAGRTVKKNIATLGPLILPLSEKLLFFVT.FMGKKL
+#=GR M4F0P0_BRACM/70-368      pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+Q6Z6C7_ORYSJ/95-384                 RFLTRPR.PVYLVDFACYKPPPERRCSRDAFMRCSRLAGCF.TAAS.........LDFQRRIVERSGLGDDTYLPAAVLREPPN..P..SMAEARREAEAVMFGAVDDLLAKT......GVSAKEIGVLVVNCSLFNPTPSLSAMVVNHYKLRGNIVSYNLGGMGCSAGLLAIDLAKDLLQ.VHR.NSYALVISMENITLNWYSGNDRSMLVSNCLFRMGGAAILLSN..RWSERRRSKYELVHTVRTHKGGDDKCFGCVTQEEDGEGNVGVALS..KDLMAVAGDALKTNITTLGPLVLPLSEQLLFMAT.LVAKKL
+#=GR Q6Z6C7_ORYSJ/95-384      pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+KCS11_ARATH/92-381                  YFMTRPR.PVYLVNFSCFKPDESRKCTKKIFMDRSKLTGSF.TEEN.........LEFQRKILQRSGLGESTYLPEAVLNVPPN..P..CMKEARKEAETVMFGAIDELLAKT......NVNPKDIGILIVNCSLFNPTPSLSAMVVNHYKLRGNILSYNLGGMGCSAGLISIDLAKHLLH.SIP.NTYAMVISMENITLNWYFGNDRSKLVSNCLFRMGGAAILLSN..KRWDRRRSKYELVDTVRTHKGADDKCFGCITQEEDSASKIGVTLS..KELMAVAGDALKTNITTLGPLVLPTSEQLLFFAT.LVGRKL
+#=GR KCS11_ARATH/92-381       pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+Q6F365_ORYSJ/100-389                YFLTRPR.PVYLVDFACYKPDDERKCSRARFMNCTERLGTF.TPEN.........VEFQRKIIERSGLGEDTYLPEAVLNIPPN..P..SMANARKEAEMVMYGALDELLAKT......GVNPKDIGILVVNCSLFNPTPSLSAMVVNHYKLRGNVVSYNLGGMGCSAGLISIDLAKDLLQ.VYP.NTYAVVISMENITLNWYFGNDRSMLVSNCLFRMGGAAILLSN..RGSARRRSKYQLVHTVRTHRGADDRCFGCVTQREDADGKTGVSLS..KDLMAVAGEALKTNITTLGPLVLPMSEQLLFFAT.LVTRKV
+#=GR Q6F365_ORYSJ/100-389     pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+KCS14_ARATH/52-334                  YSTTRSK.PVYLVDFSCHQPTDSCKISSETFFNMAKGAQLY.TEET.........IQFMTRILNRSGLGDDTYSPRCMLTSPPT..P..SMYEARHESELVIFGALNSLFKKT......GIEPREVGIFIVNCSLFNPNPSLSSMIVNRYKLKTDVKTYNLSG.......ISVDLATNLLK.ANP.NTYAVIVSTENMTLSMYRGNDRSMLVPNCLFRVGGAAVMLSN..RSQDRVRSKYELTHIVRTHKGSSDKHYTCAEQKEDSKGIVGVALS..KELTVVAGDTLKTNLTALGPLVLPLSEKLRFILF.LVKSKL
+#=GR KCS14_ARATH/52-334       sAS   ........................................................................................................................................................................................................................................................*.....................................................................
+M4EUY8_BRACM/106-388                YVTNRSK.PVYLVDFSCYKPEDERKMSVDSFLKMTEQNGAF.TDDT.........VQFQQRISNRAGLGDETYLPRGITSTPPK..L..NMSEARAEAEAVMFGALDSLFEKT......GIKPAEVGILIVNCSLFNPTPSLSAMIVNHYKMREDIKSYNLGGMGCSAGLISIDLANNLLK.ANP.NSYAVVVSTENITLNWYFGNDRSMLLCNCIFRMGGAAILLSN..RRQDRSKSKYELVNVVRTHKGSDDKNYNCVYQKEDERGTIGVSLA..RELMSVAGDALKTNITTLGPMVLPLSEQLMFLV........
+#=GR M4EUY8_BRACM/106-388     pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+Q6TMJ4_DICDI/114-404                FLSKRRR.EVYLVDFSVFQPPEQYKISHEFFVEHTKSVGWF.DQDS.........VDFQTKLLYRTGLGNETYFPAGITKKSPD..V..SMESAREEAQLVLSGCLDSLFAKT......GLKPQEIDILIVNCSLFNPTPSLAAMMMNRYKMRSDVLSYNLSGMGCSAGAISIDLAKQLLQ.VHK.NATAVVLSTENITQNWYRGNERAMLVTNTLFRMGGAAIMLSN..KSKYYWTGKYRLVASVRVTK.CHDAAYNAVYQTEDNKGNKGVRLATGRDLMTVVGDCMKTNFTILGPMVLPWSEQIKFFVN.FCHRKL
+Q6K558_ORYSJ/43-332                 VLRRRRR.PVYLLNYSCHLPDVDRKVNLEVCEYFGQRCRHY.SDDT.........ADFMRLIYRKSGLGQETYAPPFIFSGEFQ..K..TQAFAVQEAEEGLFATVAHLLAKS......DVRPRDVGFVVVACSMFSPAPSLASMIVRRFGMPPGTRTYSLAGMGCSAGTVGIDMAARALR.VSRRGGYALVVVTENMSLNWYFGENKHMLVTNCIFRVGSAAALVTD..VAARRGDAKYELVRTLRTHHGGDDAAYNAAVQMEDEEGNVGVALT..KDLVRVAGAGLRQHIATLAPHVLPVSELLRYVWR..VARAY
+#=GR Q6K558_ORYSJ/43-332      pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+Q75M74_ORYSJ/23-315                 AAARRRQSRCYLLDYVCHKPSDDRKVSTEAAGAVIERSKRL.SLPE.........YRFLLRVIVRSGIGEETYAPRNVLDGREG.EP..THGDSLGEMEDFFGDSIAELFART......GFGPRDVDVLVVNASMFSPDPSLASMIVHRYGMREDVAAYSLAGMGCSAGLISLDLARNTLA.TRP.RALALVVSTESIAPNWYTGTDKSMMLANCLFRCGGASVLVTN..DPVLRGRAKMELGCLVRANIAANDDAHACALQREDDDGTVGISLS..KALPKAAVRAFAANLRRLAPRILPITELARFAAQLLITKKL
+A0A0E0NMP2_ORYRU/23-314             AAARRRRATCYLLDYACHKPSDDRKVTTELAGAIIERNKRL.GLPE.........YRFLLKVIVNSGIGEHTYSPRNVLDARED.CP..TLRDALDEMDDFFDDAVAAVLARA......AVSPRDVDLLVINVGSFSPSPSLADRVVRRFGLRDDVMAYNLSGMGCSAGLVSVDLARNVML.TRP.RTMALVLTSESCAPNWYTGTDKSMMLGNCLFRCGGAAALLTN..DPAFRSRAKMELRCLVRAHIGAHDDAHAAAVHREDADGRLGVSLS..KALPKAAVRAFTENLQRLAPRILPAGELARFAARLLL.RKL
+#=GR A0A0E0NMP2_ORYRU/23-314  pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+Q9FW59_ORYSJ/25-322                 ARSRRRR..CYLLDYVCYKATDDRKLPTDLCGEIIQRNKLL.GLEE.........YKFLLKVIVNSGIGEETYGPRNIIGGGDARPD..RLAEGMEEMDETFHAVLDELFARSSAAGGGGVRPADVDLLVVNVSMFSPAPSLSARVVRRYNLREDVKVYNLTGMGCSATLIALDLVNNFLR.THA.NKVALVMTSESIAPNWYAGNKRSFMLGNCLFRSGGCAYFLTN..DPRHRRHAKLRLRHLVRTHTGASDDAYSCALQMEDDAGRPGFHLG..KDLPRAAVHAFVKNLRLLAPRVLPLPELLRLAFATFLSSGR
+#=GR Q9FW59_ORYSJ/25-322      pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+KCS3_ARATH/23-313                   IDSKRDQ.NCYILDYQCHKPSDDRMVNTQFSGDIILRNKHL.RLNE.........YKFLLKAIVSSGIGEQTYAPRLFFEGREQ.RP..TLQDGLSEMEEFYIDTIEKVLKRN......KISPSEIDILVVNVSMLNSTPSLSARIINHYKMREDIKVFNLTAMGCSASVISIDIVKNIFK.TYK.NKLALVVTSESLSPNWYSGNNRSMILANCLFRSGGCAVLLTN..KRSLSRRAMFKLRCLVRTHHGARDDSFNACVQKEDELGHIGVHLD..KTLPKAATRAFIDNLKVITPKILPVTELLRFMLC.LLLKKL
+#=GR KCS3_ARATH/23-313        pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+KCS19_ARATH/24-318                  VFKRRNQRNCYMLHYECYKGMEERKLDTETCAKVVQRNKNL.GLEE.........YRFLLRTMASSGIGEETYGPRNVLEGRED.SP..TLLDAHSEMDEIMFDTLDKLFHKTK....GSISPSDIDILVVNVSLFAPSPSLTSRVINRYKMREDIKSYNLSGLGCSASVISIDIVQRMFE.TRE.NALALVVSTETMGPHWYCGKDRSMMLSNCLFRAGGSSVLLTN..AARFKNQALMKLVTVVRAHVGSDDEAYSCCIQMEDRDGHPGFLLT..KYLKKAAARALTKNLQVLLPRVLPVKELIRYAIVRALKRRT
+#=GR KCS19_ARATH/24-318       pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+Q9XEP1_SORBI/93-380                 YLMRRPR.AVYLLDLACYKPGAEHAVTRETFMRLVVGYGTF.SDDS.........LAFQRKILERSGLGQGTYLPKALTSSPPN..P..CMAEARREAEAVMFGAVDQLLAKT......GVRAGDIGIVVVNSGLFSPTPSLSAMIVHHYKLRRDVSSYNLAGMGCSASLISVDLAKQLLQ.VQR.NTYALVVSLEIMAASAYVGNTRSMLVPNCIFRMGGAAVLLTN..HGTERRRAKYQLLHTVRTHQGADDRAYRCVYQEEDESGHVGVALS..KDLMSVAAEALKTNITTLGPRVLPMSEKMKMM...LVGGKA
+#=GR Q9XEP1_SORBI/93-380      pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+A0A0E0PW34_ORYRU/79-372             RLVRRPH.SVYLVDYACFRPQPSNRLPFATFAEHFRLSPHI.DDGS.........FRFVTRMMERSGLGERTYVPRGNLYLPPR..T..GMEEARDEAEIVVFAAVGDLLART......RIRPEEIDVLVTNCSVFSPTPSFADMVVNRFKLRGDVRAVHLSGMGCSAGLIAVEVARNLLQAAAPRGAHALVVSTETTSFSHYAGTSRSMLLPTALFRMGGVAMLLSTSRSSATTTTSRFRLAHIVRTLNAAEDRAYRCAYHEEDGDGNLGVNLS..KDIVPVAGEMLKANIATVGSRVLPLSEKLLYALS.LLARKV
+Q8LQT7_ORYSJ/61-349                 VRARRAR.GVYLVEYGCFRPRPCYRAPFATCLEHAHLMPYLVDEES.........VAFAIRLLERSGLGDETCVPDAYHYMPPD..R..SLRASRDESELVIFSAVDDVFARS......ALTPADIDVLIVNCSIFTPTPVFADMVVNRYKLRAEVQNVNLSGMGCSAGLVSVGLAKNLLQ.VSPPGTNVLIVSTEILSSQYYVGTERAMLLPNCLFRMGAAAMILSN..SPDH...ARFRLGRVVRTVTAARDSDYRCVFQEEDEQGNTGIRLS..KDLATTAGHALKSNIAAFGPLVLPASEQLLVAIS.FLKRKL
+Q5Z6S3_ORYSJ/79-368                 YLVMRPR.AVYLVDYACFRTAPNCRVPFATFLEHARQVPTL.TERS.........VRFMTRLLERSGLGEETCLPPAHHYIPTY..KYCTLEAARAEVDLVVFSAVDELFAKT......GVSPDDVDILVVNCSLFCPTPSFVDMIVNRYKLRSDIRSMHLSGMGCSASLISIGLARNLLQ.VAPHGARALVVSTETITPNYYVGNERAMLLPNCLFRMGGAAALLST..SPA...KARFRLKHVVRTLTGAEDSAHHCVFQEEDEHGSIGINLS..KDLMTIAGNALKANITAIAPLVLPASEQLKFALA.FIARKA
+KCS7_ARATH/38-328                   YYFFKPRCIIYLIDFSCYQPPDFLRAPVSNFIEHLTISGVF.DQES.........LDLQQKILERSGISDDASVPATVHEIPPN..A..SISAAREETHEILFAIVQDLFSKH......EIDPKSIDILVSNCSLFCPSPSITSMIINKFGMRSDIKSFSLSGMGCSAGILSVNLVKDLMK.IHG.DSLALVLSMEAVSPNGYRGKCKSMLIANTIFRMGGAAILLSN..RKQDSHKAKYKLQHIIRTHVGSDTESYESVMQQVDEEGKVGVALS..KQLVRVASKALKINVVQLGPRVLPYSEQLKYIIS.FIQRKW
+#=GR KCS7_ARATH/38-328        pAS   .....................................................................................................................................................................*..................................................................................*.....................................................................
+KCS21_ARATH/42-333                  YQRIRTRVKVYLLDFTCYRAPDSNRVPMSTLIETIYLDDKL.DQES.........IDFQARILERSWLSNQTSIPRSLMEIPLK..K..SLSSVKIETMTTIFTSVEDLLRKN......KLSPRSIDILITNCSLHSPSPSLSAMVINKFHMRSNIKSFNLSGMGCAAGILSVNLANDLLQ.AHR.GSLALIVSTEALNTHWYIGKDRSMLLTNCLFRMGAAAVLMSS..NDHDRDNAKYELLHVVRKNKAKDDRAYRCIYQDIDSDEKQGVSIT..KDVISVAGDMLKMNLTSLGPLVLPYLEQFQYVIQHILCKKL
+#=GR KCS21_ARATH/42-333       sAS   .....................................................................................................................................................................*........................................................................................................................................................
+#=GC seq_cons                       hhhpRsR.sVYLlDauCa+Psspp+lshpphhchsphstph.stcs.........lcF.p+llpRSGLG--TYhPculhphPsp..s..ohtsARpEsEtVhFuAl-cLht+T......ulsPc-IslLVVNCSlFsPTPSLouMlVN+YKLRssl+SaNLuGMGCSAGlISlDLA+sLLp.sp..NohALVVSTEslo.NWYhGscRSMLlsNCLFRhGGAAlLLSN..cstcRp+uKYcLs+sVRTHpGu-DcuasCshQcEDccGpsGVuLS..K-LhslAGcALKsNlssLGPhVLPhSEpLhFhhs.hlt+Kl
+//

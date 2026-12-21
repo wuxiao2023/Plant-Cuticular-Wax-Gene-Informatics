@@ -1,0 +1,10 @@
+host=GUJIE  user=Administrator  2026/10/27 ÖÜ¶þ 22:58:31.67  
+[STEP 1/4] engine decisive test - real Windows cmd 
+
+Microsoft Windows [°æ±¾ 10.0.26200.9711]
+ 
+80d8abeac80bc88752dae3ba351fff17
+5941ed8a456c061fe0a6faeebdb4a4e1
+hmmsearch -h EXIT=0 
+real-search EXIT=0  hits=6  search_out.txt bytes=8824 
+hmmbuild round-trip: hmmbuild EXIT=0  hmmsearch EXIT=0  self-hits=3 
