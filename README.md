@@ -51,29 +51,7 @@ Protein_sequences.txt: The id and corresponding protein sequences of resulting g
 
 When the execution is successful, the directory where txt is located will be output: Result path: ./OutFolder
 
-Intermediate files (blast/hmm/tree per-gene) are kept in ONE folder per gene named after the gene (e.g. `AGO1/`), merged in v5 (previously split into `197/` + `AGO1/`).
-
-# Quick self-check (v6.2: use the shipped species file Aratha.pep.fa)
-
-```
-# (a) identification rule check — v6.2 "和"=AND: only proteins carrying ALL domains qualify
-java -jar PCWGi.jar -gene 197 -in Aratha.pep.fa -tree 0 -o smoke_out
-head smoke_out/Result.txt
-# expect: 2 lines (header + 1 data row: AT1G48410 with all 6 Pfam accessions)
-# NOTE: v5/v6 expected 11 lines here — v6.2 is stricter by design (see "v6.2 rule fix" below).
-
-# (b) tree check — AGO1 has only 1 qualifying protein under AND, so its tree is skipped;
-#     use WRI4 (15 qualifying proteins) instead
-java -jar PCWGi.jar -gene 72 -in Aratha.pep.fa -o smoke_tree
-# expect: 16 lines (header + 15 data rows) and smoke_tree/WRI4.ML.tree.pdf
-```
-
-If a gene has fewer than 2 qualifying proteins, tree building prints
-`tree: skip <gene> (sequences < 2)` and produces no PDF for that gene — this is
-expected under the AND rule (Result.txt is unaffected).
-
-The renderer needs NO extra pip packages on any platform: if ete3/PyQt5 are present they are used for the classic circular rendering; otherwise a built-in zero-dependency renderer (pure Python, standard library only) produces the same PDF plus an SVG preview.
-
 # Note:
+
 According to GitHub website's policy, prohibit users from uploading files with memory greater than 100M. Therefore, we only uploaded the key code without the dependent tools. Please download the full version from PCWGdb (http://www.pcwgdb.org.cn/pcwgdb/web/download) to use directly.
 
