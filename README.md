@@ -48,6 +48,7 @@ We default to output the first 1000000 sequences that conform to evalue when run
 
 Result.txt: The resulting genes were identified and the corresponding information (tab separated).
 Protein_sequences.txt: The id and corresponding protein sequences of resulting genes.
+ML.pdf: Maximum-likelihood phylogenetic trees inferred for each gene.
 
 When the execution is successful, the directory where txt is located will be output: Result path: ./OutFolder
 
